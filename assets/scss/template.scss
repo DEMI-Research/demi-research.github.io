@@ -340,21 +340,15 @@
 .lab-people-page .article-container > h1 { margin-bottom: 12px; color: #292d25; font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", serif; font-size: 38px; }
 .lab-team { max-width: 1080px; margin: 44px auto 0; }
 .lab-team-section + .lab-team-section { margin-top: 52px; }
-.lab-team-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 20px; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid #ddd8ce; }
-.lab-team-heading h2 { margin: 0; color: #34382f; font-size: 19px; font-weight: 700; }
-.lab-team-heading span { color: #8b9085; font-size: 12px; }
-.lab-team-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-.lab-team-card { display: flex; align-items: center; gap: 13px; min-width: 0; padding: 15px; border: 1px solid #e3ded4; border-radius: 8px; background: #fff; color: inherit; text-decoration: none; transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease; }
-.lab-team-card:hover { transform: translateY(-2px); border-color: #c9b5a1; box-shadow: 0 10px 24px rgba(73, 57, 42, .07); }
-.lab-team-avatar { display: grid; width: 72px; height: 72px; flex: 0 0 72px; overflow: hidden; place-items: center; border-radius: 50%; background: #eee7dc; color: #8a654b; font-size: 24px; }
-.lab-team-avatar img { width: 100%; height: 100%; object-fit: cover; object-position: center 22%; }
-.lab-team-copy { min-width: 0; }
-.lab-team-copy strong,
-.lab-team-copy em,
-.lab-team-copy small { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.lab-team-copy strong { color: #34382f; font-size: 15px; }
-.lab-team-copy em { margin-top: 4px; color: #9a6041; font-size: 11px; font-style: normal; }
-.lab-team-copy small { margin-top: 5px; color: #8c9086; font-size: 10px; }
+.lab-team-heading { margin-bottom: 28px; padding-bottom: 12px; border-bottom: 1px solid #ddd8ce; text-align: center; }
+.lab-team-heading h2 { margin: 0; color: #34382f; font-size: 24px; font-weight: 700; }
+.lab-team-heading span { color: #8b9085; font-size: 13px; }
+.lab-team .row { justify-content: center; }
+.lab-team .people-person { margin-bottom: 32px; text-align: center; }
+.lab-team .people-person .avatar { width: 150px; height: 150px; border: 4px solid #fff; object-fit: cover; object-position: center 22%; box-shadow: 0 8px 22px rgba(65, 53, 39, .12); }
+.lab-team .portrait-title h2 { margin-top: 14px; color: #4b5146; font-size: 17px; font-weight: 600; }
+.lab-team .portrait-title h2 a { color: inherit; }
+.lab-team-initial { display: grid; width: 150px; height: 150px; margin: auto; place-items: center; border: 4px solid #fff; border-radius: 50%; background: #eee7dc; color: #8a654b; font-size: 44px; box-shadow: 0 8px 22px rgba(65, 53, 39, .12); }
 
 /* Shared styling for the remaining site pages. */
 .lab-projects-page .article-container,
@@ -479,7 +473,6 @@
 @media (max-width: 1000px) {
   .lab-hero-grid { gap: 36px; }
   .lab-hero-visual img { height: 460px; }
-  .lab-team-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 @media (max-width: 800px) {
@@ -507,7 +500,6 @@
   .lab-group-grid { grid-template-columns: 1fr; gap: 22px; }
   .lab-home-note { padding: 48px 0; }
   .lab-home-note-inner { gap: 22px; }
-  .lab-team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 520px) {
@@ -531,7 +523,6 @@
   .lab-hero-caption span:last-child { display: none; }
   .lab-group-body { padding: 20px; }
   .lab-group-title-row h3 { font-size: 19px; }
-  .lab-team-grid { grid-template-columns: 1fr; }
   .lab-people-page .article-container { padding-top: 48px; }
   .lab-people-page .article-container > h1 { font-size: 31px; }
 }
@@ -541,8 +532,6 @@
   .lab-group-card:hover,
   .lab-group-cover img,
   .lab-group-card:hover .lab-group-cover img,
-  .lab-team-card,
-  .lab-team-card:hover,
   .lab-group-arrow,
   .lab-button { transform: none; transition: none; }
 }
