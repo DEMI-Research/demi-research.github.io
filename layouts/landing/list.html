@@ -1,0 +1,91 @@
+{{ define "main" }}
+{{- if .IsHome -}}
+{{- $snapshot := .Site.Data.lab_snapshot -}}
+{{- $hero := resources.Get "media/人大照片.png" -}}
+{{- $groups := where .Site.RegularPages "Section" "post" -}}
+{{- $groups = $groups.ByParam "priority" -}}
+<main class="lab-home-main">
+  <section class="lab-hero">
+    <div class="lab-container lab-hero-grid">
+      <div class="lab-hero-copy">
+        <p class="lab-eyebrow"><span></span> RENMIN UNIVERSITY OF CHINA</p>
+        <h1>数据工程与<br>多模态智能实验室</h1>
+        <p class="lab-hero-en">Data Engineering &amp; Multimodal Intelligence Laboratory</p>
+        <p class="lab-hero-lead">聚焦数据工程与多模态智能，围绕知识记忆、多模因果、可信检索和多模智能开展协同研究，推动大模型记忆、多模态推理、安全可信人工智能与智能决策的融合创新。</p>
+        <div class="lab-hero-actions">
+          <a class="lab-button lab-button-primary" href="#research-groups">了解科研小组 <span aria-hidden="true">↗</span></a>
+          <a class="lab-button lab-button-secondary" href="{{ "people" | relURL }}">认识团队 <span aria-hidden="true">→</span></a>
+        </div>
+        <dl class="lab-stats">
+          <div><dt>{{ len $groups }}</dt><dd>科研小组</dd></div>
+          <div><dt>{{ len $snapshot.users }}</dt><dd>团队成员</dd></div>
+          <div><dt>4</dt><dd>核心研究方向</dd></div>
+        </dl>
+      </div>
+      <div class="lab-hero-visual">
+        {{ with $hero }}
+        <img src="{{ (.Resize "1200x").RelPermalink }}" alt="中国人民大学校园" fetchpriority="high">
+        {{ end }}
+        <div class="lab-hero-caption">
+          <span>DEMI Lab</span>
+          <span>数据 · 知识 · 智能</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="lab-focus-band" aria-label="实验室研究关注">
+    <div class="lab-container lab-focus-inner">
+      <span class="lab-focus-label">研究关注</span>
+      <div class="lab-focus-tags">
+        <span>大语言模型</span><span>知识工程</span><span>记忆机制</span><span>多模态推理</span><span>可信人工智能</span><span>智能决策</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="research-groups" class="lab-groups-section">
+    <div class="lab-container">
+      <header class="lab-section-heading">
+        <div>
+          <p class="lab-eyebrow"><span></span> RESEARCH GROUPS</p>
+          <h2>四个小组，协同探索智能前沿</h2>
+        </div>
+        <p>从知识记忆到多模态智能，以问题为导向开展交叉研究，让理论、方法与应用彼此连接。</p>
+      </header>
+      <div class="lab-group-grid">
+        {{ range $index, $page := $groups }}
+        <a class="lab-group-card" href="{{ $page.RelPermalink }}">
+          <div class="lab-group-cover">
+            {{ with $page.Resources.GetMatch "featured.*" }}
+            <img src="{{ .RelPermalink }}" alt="{{ $page.Title }}研究主题" loading="lazy">
+            {{ end }}
+            <span class="lab-group-index">0{{ add $index 1 }}</span>
+          </div>
+          <div class="lab-group-body">
+            <div class="lab-group-title-row">
+              <h3>{{ $page.Title }}</h3>
+              <span class="lab-group-arrow" aria-hidden="true">↗</span>
+            </div>
+            <p>{{ $page.Params.summary }}</p>
+            <span class="lab-group-link">了解小组与成员</span>
+          </div>
+        </a>
+        {{ end }}
+      </div>
+    </div>
+  </section>
+
+  <section class="lab-home-note">
+    <div class="lab-container lab-home-note-inner">
+      <div>
+        <p class="lab-eyebrow"><span></span> OUR MISSION</p>
+        <h2>以扎实研究，连接学术创新与真实世界。</h2>
+      </div>
+      <p>实验室持续关注大语言模型、知识工程、多模态推理、安全可信人工智能与智能决策，促进科研成果、人才培养与产业合作的融合创新。</p>
+    </div>
+  </section>
+</main>
+{{- else -}}
+{{ .Content }}
+{{- end -}}
+{{ end }}

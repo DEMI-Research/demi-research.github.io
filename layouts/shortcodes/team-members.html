@@ -1,0 +1,52 @@
+{{- $users := .Site.Data.lab_snapshot.users -}}
+{{- $byName := dict -}}
+{{- range $user := $users -}}{{- $byName = merge $byName (dict $user.name $user) -}}{{- end -}}
+{{- $orderedNames := dict -}}
+{{- $orderedNames = merge $orderedNames (dict "teachers" (slice "瞿剑峰" "李丝雨" "陈彧" "周伟" "杨强")) -}}
+{{- $sections := slice -}}
+{{- $directorUsers := slice -}}
+{{- range $user := $users -}}{{- if eq $user.people_group "实验室主任" -}}{{- $directorUsers = $directorUsers | append $user -}}{{- end -}}{{- end -}}
+{{- $sections = $sections | append (dict "title" "实验室主任" "users" $directorUsers) -}}
+{{- $managementUsers := slice -}}
+{{- range $user := $users -}}{{- if eq $user.people_group "实验室管理" -}}{{- $managementUsers = $managementUsers | append $user -}}{{- end -}}{{- end -}}
+{{- $sections = $sections | append (dict "title" "实验室管理" "users" $managementUsers) -}}
+{{- $teacherUsers := slice -}}
+{{- range $name := index $orderedNames "teachers" -}}{{- with index $byName $name -}}{{- $teacherUsers = $teacherUsers | append . -}}{{- end -}}{{- end -}}
+{{- $sections = $sections | append (dict "title" "实验室教师" "users" $teacherUsers) -}}
+{{- range $group := slice "在读博士生" "在读硕士生" -}}
+  {{- $members := where $users "people_group" $group -}}
+  {{- $sections = $sections | append (dict "title" $group "users" $members) -}}
+{{- end -}}
+{{- $studentUsers := slice -}}
+{{- range $user := $users -}}{{- if eq $user.people_group "本科先锋队" -}}{{- $studentUsers = $studentUsers | append $user -}}{{- end -}}{{- end -}}
+{{- range $user := $users -}}{{- if eq $user.people_group "外部实习生" -}}{{- $studentUsers = $studentUsers | append $user -}}{{- end -}}{{- end -}}
+{{- $sections = $sections | append (dict "title" "本科生先锋队与外部实习生" "users" $studentUsers) -}}
+<div class="lab-team">
+  {{ range $section := $sections }}
+  {{ if $section.users }}
+  <section class="lab-team-section">
+    <header class="lab-team-heading">
+      <h2>{{ $section.title }}</h2>
+      <span>{{ len $section.users }} 人</span>
+    </header>
+    <div class="lab-team-grid">
+      {{ range $user := $section.users }}
+      {{- $authorPage := $.Site.GetPage (printf "/authors/%s" $user.slug) -}}
+      {{- $avatar := "" -}}
+      {{- with $authorPage -}}{{- with .Resources.GetMatch "avatar.*" -}}{{- $avatar = .RelPermalink -}}{{- end -}}{{- end -}}
+      <a class="lab-team-card" href="{{ "/author/" | relURL }}{{ $user.slug }}/">
+        <span class="lab-team-avatar">
+          {{- if $avatar -}}<img src="{{ $avatar }}" alt="{{ $user.name }}" loading="lazy">{{- else -}}<span>{{ substr $user.name 0 1 }}</span>{{- end -}}
+        </span>
+        <span class="lab-team-copy">
+          <strong>{{ $user.name }}</strong>
+          <em>{{ if and (eq $user.people_group "本科先锋队") $user.is_ruc }}本科生{{ else if eq $user.people_group "外部实习生" }}外部实习生{{ else }}{{ $user.people_group }}{{ end }}</em>
+          {{ with $user.groups }}<small>{{ delimit . " · " }}</small>{{ end }}
+        </span>
+      </a>
+      {{ end }}
+    </div>
+  </section>
+  {{ end }}
+  {{ end }}
+</div>
