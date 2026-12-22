@@ -802,7 +802,7 @@
       "display_order": 40
     },
     {
-      "id": 46,
+      "id": 47,
       "name": "彭可芯",
       "title": "本科（人大）",
       "school": "中国人民大学中法学院",
@@ -813,11 +813,11 @@
       "display_order": 41,
       "is_ruc": true,
       "role": "student",
-      "slug": "member-46",
+      "slug": "member-47",
       "avatar": "avatar.png"
     },
     {
-      "id": 46,
+      "id": 48,
       "name": "王弋嘉",
       "title": "本科（人大）",
       "school": "中国人民大学中法学院",
@@ -828,7 +828,7 @@
       "display_order": 42,
       "is_ruc": true,
       "role": "student",
-      "slug": "member-46",
+      "slug": "member-48",
       "avatar": "avatar.png"
     },
     {
