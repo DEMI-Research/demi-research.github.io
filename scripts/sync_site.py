@@ -16,11 +16,17 @@ from pathlib import Path
 import yaml
 from PIL import Image, ImageDraw
 
+try:
+    import cv2
+except ImportError:
+    cv2 = None
+
 ROOT = Path(__file__).resolve().parents[1]
 AUTHORS = ROOT / "content" / "authors"
 POSTS = ROOT / "content" / "post"
 DATA = ROOT / "data" / "lab_snapshot.json"
 AVATARS = ROOT / "static" / "avatars"
+FACE_MODEL = ROOT / ".sync-materials" / "face_detection_yunet_2023mar.onnx"
 
 MISSING_SLUGS = {
     5: "zhouwei",
@@ -98,6 +104,36 @@ def make_cartoon_avatar(path: Path, seed: int) -> None:
     image.save(path, "PNG")
 
 
+def make_square_avatar(source: Path, target: Path) -> None:
+    """Create a face-aware square thumbnail so portraits keep the full head."""
+    image = Image.open(source).convert("RGB")
+    if image.width == image.height:
+        image = image.resize((512, 512), Image.Resampling.LANCZOS)
+    else:
+        crop = (0, (image.height - image.width) // 2, image.width, (image.height + image.width) // 2)
+        if cv2 is not None and FACE_MODEL.exists():
+            bgr = cv2.imread(str(source))
+            if bgr is not None:
+                height_px, width_px = bgr.shape[:2]
+                detector = cv2.FaceDetectorYN_create(str(FACE_MODEL), "", (width_px, height_px), score_threshold=0.65)
+                faces = detector.detect(bgr)[1]
+                if faces is not None and len(faces):
+                    x, y, width, height = max(faces, key=lambda box: box[2] * box[3])[:4]
+                    side = int(max(width * 2.05, height * 2.35))
+                    center_x = x + width / 2
+                    center_y = y + height * 0.43
+                    left = int(center_x - side / 2)
+                    top = int(center_y - side / 2)
+                    left = max(0, min(left, image.width - side))
+                    top = max(0, min(top, image.height - side))
+                    crop = (left, top, left + side, top + side)
+        image = image.crop(crop).resize((512, 512), Image.Resampling.LANCZOS)
+    if target.suffix.lower() in {".jpg", ".jpeg"}:
+        image.save(target, "JPEG", quality=92, optimize=True)
+    else:
+        image.save(target, "PNG", optimize=True)
+
+
 def school_from_email(email: str) -> str:
     domain = email.lower().split("@")[-1]
     for suffix, school in SCHOOL_BY_DOMAIN.items():
@@ -167,6 +203,10 @@ def main() -> None:
             slug = preferred_slug or f"member-{user['id']}"
             chosen[user["name"]] = (AUTHORS / slug / "_index.md", {}, "")
 
+    AVATARS.mkdir(parents=True, exist_ok=True)
+    for existing in AVATARS.glob("*-avatar.*"):
+        existing.unlink()
+
     for user in users:
         path, profile, body = chosen[user["name"]]
         group = people_group(user, profile)
@@ -181,8 +221,7 @@ def main() -> None:
             path.parent.mkdir(parents=True, exist_ok=True)
             make_cartoon_avatar(path.parent / "avatar.png", user["id"])
 
-        AVATARS.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(avatar_path(path.parent), AVATARS / f"{user['slug']}-{user['avatar']}")
+        make_square_avatar(avatar_path(path.parent), AVATARS / f"{user['slug']}-{user['avatar']}")
 
         interests = profile.get("interests") or []
         if not interests:
