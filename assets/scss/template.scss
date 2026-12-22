@@ -34,9 +34,9 @@
 }
 
 .lab-member-avatar {
-  width: 54px;
-  height: 54px;
-  flex: 0 0 54px;
+  width: 64px;
+  height: 64px;
+  flex: 0 0 64px;
   overflow: hidden;
   border-radius: 50%;
   display: grid;
@@ -50,6 +50,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 22%;
 }
 
 .lab-member-copy {
@@ -342,11 +343,11 @@
 .lab-team-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 20px; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid #ddd8ce; }
 .lab-team-heading h2 { margin: 0; color: #34382f; font-size: 19px; font-weight: 700; }
 .lab-team-heading span { color: #8b9085; font-size: 12px; }
-.lab-team-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.lab-team-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
 .lab-team-card { display: flex; align-items: center; gap: 13px; min-width: 0; padding: 15px; border: 1px solid #e3ded4; border-radius: 8px; background: #fff; color: inherit; text-decoration: none; transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease; }
 .lab-team-card:hover { transform: translateY(-2px); border-color: #c9b5a1; box-shadow: 0 10px 24px rgba(73, 57, 42, .07); }
-.lab-team-avatar { display: grid; width: 58px; height: 58px; flex: 0 0 58px; overflow: hidden; place-items: center; border-radius: 50%; background: #eee7dc; color: #8a654b; font-size: 21px; }
-.lab-team-avatar img { width: 100%; height: 100%; object-fit: cover; }
+.lab-team-avatar { display: grid; width: 72px; height: 72px; flex: 0 0 72px; overflow: hidden; place-items: center; border-radius: 50%; background: #eee7dc; color: #8a654b; font-size: 24px; }
+.lab-team-avatar img { width: 100%; height: 100%; object-fit: cover; object-position: center 22%; }
 .lab-team-copy { min-width: 0; }
 .lab-team-copy strong,
 .lab-team-copy em,
@@ -354,6 +355,126 @@
 .lab-team-copy strong { color: #34382f; font-size: 15px; }
 .lab-team-copy em { margin-top: 4px; color: #9a6041; font-size: 11px; font-style: normal; }
 .lab-team-copy small { margin-top: 5px; color: #8c9086; font-size: 10px; }
+
+/* Shared styling for the remaining site pages. */
+.lab-projects-page .article-container,
+.lab-papers-page .article-container,
+.lab-opensource-page .article-container {
+  max-width: 980px;
+  margin-top: 56px;
+  margin-bottom: 72px;
+  padding: 44px 52px 52px;
+  border: 1px solid #e4dfd5;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 14px 40px rgba(65, 53, 39, .04);
+}
+
+.lab-projects-page .article-container > header,
+.lab-papers-page .article-container > header,
+.lab-opensource-page .article-container > header { margin-bottom: 32px; }
+
+.lab-projects-page .article-container > header h1,
+.lab-papers-page .article-container > header h1,
+.lab-opensource-page .article-container > header h1,
+.lab-graduate-page .wg-people h1,
+.lab-activities-page .wg-collection h1,
+.lab-contact-page .wg-contact h1 {
+  margin: 0 0 12px;
+  color: #292d25;
+  font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", serif;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.lab-projects-page .article-container > header h1::after,
+.lab-papers-page .article-container > header h1::after,
+.lab-opensource-page .article-container > header h1::after,
+.lab-graduate-page .wg-people h1::after,
+.lab-activities-page .wg-collection h1::after,
+.lab-contact-page .wg-contact h1::after {
+  display: block;
+  width: 42px;
+  height: 3px;
+  margin-top: 16px;
+  background: #b45b36;
+  content: "";
+}
+
+.lab-projects-page .article-container { font-size: 15px; line-height: 1.9; }
+.lab-projects-page .article-container ul { margin: 0; padding: 0; list-style: none; }
+.lab-projects-page .article-container ul > li {
+  position: relative;
+  margin: 0 0 14px;
+  padding: 18px 20px 18px 24px;
+  border: 1px solid #e8e2d8;
+  border-left: 3px solid #b45b36;
+  border-radius: 6px;
+  background: #fcfbf8;
+  color: #4f554b;
+  transition: border-color .18s ease, background .18s ease;
+}
+.lab-projects-page .article-container ul > li:hover { border-color: #cdb8a4; background: #fff; }
+
+.lab-papers-page .article-container { color: #4f554b; font-size: 15px; line-height: 1.95; }
+.lab-papers-page .article-container p { margin: 0 0 18px; }
+.lab-papers-page .article-container p > strong:only-child { display: inline-block; margin: 18px 0 10px; color: #9f5233; font-family: Georgia, serif; font-size: 23px; }
+.lab-papers-page .article-container ol { margin: 0 0 30px; padding-left: 26px; }
+.lab-papers-page .article-container ol > li { margin-bottom: 13px; padding-left: 5px; }
+.lab-papers-page .article-container ol > li::marker { color: #b45b36; font-weight: 700; }
+.lab-papers-page .article-container strong { color: #34382f; }
+
+.lab-opensource-page .article-container { color: #4f554b; font-size: 15px; line-height: 1.8; }
+.lab-opensource-page .pub-list-item { margin-bottom: 18px !important; padding: 20px 22px; border: 1px solid #e6e0d6; border-radius: 8px; background: #fcfbf8; }
+.lab-opensource-page .pub-list-item:hover { border-color: #cdb8a4; background: #fff; }
+.lab-opensource-page .pub-icon { margin-right: 10px; color: #b45b36; }
+.lab-opensource-page .article-title { color: #34382f; }
+.lab-opensource-page .btn { border-radius: 5px; }
+
+.lab-graduate-page,
+.lab-activities-page,
+.lab-contact-page { background: #f8f6f1; }
+.lab-graduate-page .wg-people,
+.lab-activities-page .wg-collection,
+.lab-contact-page .wg-contact { padding: 72px 0 84px; }
+.lab-graduate-page .wg-people .container,
+.lab-activities-page .wg-collection .container,
+.lab-contact-page .wg-contact .container { max-width: 1120px; }
+.lab-graduate-page .wg-people h1,
+.lab-activities-page .wg-collection h1,
+.lab-contact-page .wg-contact h1 { text-align: left; }
+.lab-graduate-page .wg-people .avatar { border: 4px solid #fff; box-shadow: 0 8px 22px rgba(65, 53, 39, .12); object-position: center 22%; }
+.lab-graduate-page .wg-people .portrait-title h3 { color: #4b5146; }
+.lab-graduate-page .wg-people .portrait-title p { color: #858a80; }
+
+.lab-activities-page .wg-collection .card { overflow: hidden; border: 1px solid #e3ddd3; border-radius: 8px; background: #fff; box-shadow: none; }
+.lab-activities-page .wg-collection .card:hover { box-shadow: 0 14px 32px rgba(65, 53, 39, .08); }
+.lab-activities-page .wg-collection .card-img { aspect-ratio: 16 / 10; object-fit: cover; }
+.lab-activities-page .wg-collection .card-body { padding: 18px 20px 22px; }
+.lab-activities-page .wg-collection .card-title { color: #34382f; font-size: 17px; }
+.lab-activities-page .wg-collection .card-text { color: #7c8177; font-size: 13px; }
+
+.lab-contact-page .wg-contact { color: #4f554b; font-size: 16px; line-height: 2; }
+.lab-contact-page .wg-contact .fa-envelope,
+.lab-contact-page .wg-contact .fa-map-marker-alt { color: #b45b36; }
+.lab-contact-page .wg-contact .mt-4 { margin-top: 26px !important; }
+.lab-contact-page .wg-contact iframe { border-radius: 8px; }
+.lab-contact-page .wg-contact a[href^="mailto:"] { color: #9f5233; font-weight: 600; text-decoration: none; }
+.lab-contact-page .wg-contact a[href^="mailto:"]:hover { text-decoration: underline; }
+
+.lab-director-page #profile-page { padding: 64px 0 80px; background: #f8f6f1; }
+.lab-director-page #profile-page .container { max-width: 1120px; }
+.lab-director-page #profile { text-align: center; }
+.lab-director-page #profile .avatar { width: 230px; height: 230px; border: 6px solid #fff; object-fit: cover; object-position: center 22%; box-shadow: 0 16px 38px rgba(65, 53, 39, .16); }
+.lab-director-page #profile .portrait-title { margin-top: 22px; }
+.lab-director-page #profile .portrait-title h2 { color: #292d25; font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", serif; font-size: 32px; }
+.lab-director-page #profile .portrait-title h3 { color: #777d71; font-size: 15px; }
+.lab-director-page #profile .network-icon { justify-content: center; }
+.lab-director-page #profile-page .col-lg-8 { color: #4f554b; font-size: 16px; line-height: 2; }
+.lab-director-page #profile-page .col-lg-8 p strong { color: #34382f; }
+.lab-director-page #profile-page .col-lg-8 ul { padding-left: 22px; }
+.lab-director-page #profile-page .col-lg-8 li { margin-bottom: 7px; }
 
 @media (max-width: 1000px) {
   .lab-hero-grid { gap: 36px; }
@@ -363,6 +484,14 @@
 
 @media (max-width: 800px) {
   .lab-container { width: calc(100% - 40px); max-width: 680px; }
+  .lab-projects-page .article-container,
+  .lab-papers-page .article-container,
+  .lab-opensource-page .article-container { margin-top: 32px; padding: 30px 26px 36px; }
+  .lab-graduate-page .wg-people,
+  .lab-activities-page .wg-collection,
+  .lab-contact-page .wg-contact { padding: 52px 0 64px; }
+  .lab-director-page #profile-page { padding: 44px 0 60px; }
+  .lab-director-page #profile { margin-bottom: 36px; }
   .lab-hero { padding: 64px 0 52px; }
   .lab-hero-grid,
   .lab-section-heading,
@@ -383,6 +512,15 @@
 
 @media (max-width: 520px) {
   .lab-container { width: calc(100% - 32px); }
+  .lab-projects-page .article-container,
+  .lab-papers-page .article-container,
+  .lab-opensource-page .article-container { padding: 26px 20px 32px; }
+  .lab-projects-page .article-container > header h1,
+  .lab-papers-page .article-container > header h1,
+  .lab-opensource-page .article-container > header h1,
+  .lab-graduate-page .wg-people h1,
+  .lab-activities-page .wg-collection h1,
+  .lab-contact-page .wg-contact h1 { font-size: 30px; }
   .lab-hero h1 { font-size: 35px; }
   .lab-hero-en { font-size: 14px; }
   .lab-hero-lead { font-size: 14px; line-height: 1.9; }

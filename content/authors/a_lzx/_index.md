@@ -3,6 +3,9 @@ title: 李直旭
 first_name: 直旭
 last_name: 李
 superuser: true
+
+design:
+  css_class: lab-director-page
 role: 教授，博士生导师
 grade: 1
 organizations:

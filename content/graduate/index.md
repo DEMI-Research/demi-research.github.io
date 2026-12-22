@@ -4,6 +4,9 @@ date: 2022-10-24
 
 type: landing
 
+design:
+  css_class: lab-graduate-page
+
 sections:
   - block: people
     content:

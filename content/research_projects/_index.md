@@ -3,6 +3,9 @@ title: 科研项目
 # Listing view
 view: showcase
 
+design:
+  css_class: lab-projects-page
+
 # Optional header image (relative to `assets/media/` folder).
 banner:
   caption: ''

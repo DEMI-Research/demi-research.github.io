@@ -7,5 +7,6 @@ public/
 .hugo_build.lock
 preview-new/
 preview-v2/
+preview-v3/
 __pycache__/
 assets/jsconfig.json

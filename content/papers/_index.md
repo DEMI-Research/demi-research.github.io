@@ -4,6 +4,9 @@ title: 著作论文
 # Listing view
 view: citation
 
+design:
+  css_class: lab-papers-page
+
 # Optional banner image (relative to `assets/media/` folder).
 banner:
   caption: ''

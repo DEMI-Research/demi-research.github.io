@@ -2,6 +2,9 @@
 title: 团队活动
 type: landing
 
+design:
+  css_class: lab-activities-page
+
 sections:
   - block: collection
     id: posts
