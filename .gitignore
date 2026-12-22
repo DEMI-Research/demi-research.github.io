@@ -4,4 +4,7 @@
 # Hugo
 /resources/
 public/
+.hugo_build.lock
+preview-new/
+__pycache__/
 assets/jsconfig.json
