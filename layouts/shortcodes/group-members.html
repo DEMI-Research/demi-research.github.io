@@ -17,10 +17,12 @@
 {{- if eq $section "teachers" -}}
 <div class="lab-group-teachers">
   {{- range $members -}}
-    {{- $avatar := printf "/avatars/%s-%s" .slug .avatar -}}
+    {{- $authorPage := $.Site.GetPage (printf "/authors/%s" .slug) -}}
+    {{- $avatar := "" -}}
+    {{- with $authorPage -}}{{- with .Resources.GetMatch "avatar.*" -}}{{- $avatar = .RelPermalink -}}{{- end -}}{{- end -}}
     <a class="lab-group-teacher" href="{{ "/author/" | relURL }}{{ .slug }}/">
       <span class="lab-group-avatar">
-        <img src="{{ $avatar | relURL }}" alt="{{ .name }}" width="112" height="112" loading="lazy">
+        <img src="{{ $avatar }}" alt="{{ .name }}" width="150" height="150" loading="lazy">
       </span>
       <strong>{{ .name }}</strong>
     </a>
@@ -29,10 +31,12 @@
 {{- else -}}
 <div class="lab-group-members">
   {{- range $members -}}
-    {{- $avatar := printf "/avatars/%s-%s" .slug .avatar -}}
+    {{- $authorPage := $.Site.GetPage (printf "/authors/%s" .slug) -}}
+    {{- $avatar := "" -}}
+    {{- with $authorPage -}}{{- with .Resources.GetMatch "avatar.*" -}}{{- $avatar = .RelPermalink -}}{{- end -}}{{- end -}}
     <div class="lab-group-member">
       <span class="lab-group-avatar">
-        <img src="{{ $avatar | relURL }}" alt="{{ .name }}" width="144" height="144" loading="lazy">
+        <img src="{{ $avatar }}" alt="{{ .name }}" width="150" height="150" loading="lazy">
       </span>
       <strong>{{ .name }}</strong>
       {{- with .projects }}

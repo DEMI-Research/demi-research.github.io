@@ -15,6 +15,7 @@
 {{- $sections = $sections | append (dict "title" "实验室教师" "users" $teacherUsers) -}}
 {{- range $group := slice "在读博士生" "在读硕士生" -}}
   {{- $members := where $users "people_group" $group -}}
+  {{- if eq $group "在读硕士生" -}}{{- $members = sort $members "display_order" "asc" -}}{{- end -}}
   {{- $sections = $sections | append (dict "title" $group "users" $members) -}}
 {{- end -}}
 {{- $studentUsers := slice -}}

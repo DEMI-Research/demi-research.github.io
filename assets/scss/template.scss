@@ -31,8 +31,8 @@
 
 .lab-group-avatar {
   display: block;
-  width: 112px;
-  height: 112px;
+  width: 150px;
+  height: 150px;
   overflow: hidden;
   border: 4px solid #fff;
   border-radius: 50%;
@@ -45,7 +45,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 20%;
+  object-position: center 22%;
 }
 
 .lab-group-teacher strong,
@@ -69,8 +69,8 @@
 }
 
 .lab-group-member .lab-group-avatar {
-  width: 144px;
-  height: 144px;
+  width: 150px;
+  height: 150px;
 }
 
 .lab-group-projects {
@@ -151,7 +151,7 @@
 
 @media (max-width: 680px) {
   .lab-group-members { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 16px; }
-  .lab-group-member .lab-group-avatar { width: 120px; height: 120px; }
+  .lab-group-member .lab-group-avatar { width: 132px; height: 132px; }
 }
 
 @media (max-width: 560px) {
