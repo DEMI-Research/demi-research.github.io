@@ -3,6 +3,9 @@ title: 多模因果小组
 date: 2026-12-22
 priority: 2
 summary: 多模态推理、因果发现、可解释智能
+authors: []
+design:
+  css_class: lab-group-page
 ---
 
 ## 小组简介
@@ -15,6 +18,10 @@ summary: 多模态推理、因果发现、可解释智能
 - 因果发现
 - 可解释智能
 
-## 指导老师与成员
+## 指导老师
 
-{{< group-members "多模因果小组" >}}
+{{< group-members "多模因果小组" "teachers" >}}
+
+## 小组成员
+
+{{< group-members "多模因果小组" "students" >}}

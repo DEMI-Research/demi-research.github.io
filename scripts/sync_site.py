@@ -20,6 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 AUTHORS = ROOT / "content" / "authors"
 POSTS = ROOT / "content" / "post"
 DATA = ROOT / "data" / "lab_snapshot.json"
+AVATARS = ROOT / "static" / "avatars"
 
 MISSING_SLUGS = {
     5: "zhouwei",
@@ -31,6 +32,9 @@ MISSING_SLUGS = {
     42: "dongpeixuan",
     43: "yuzhiyu",
     44: "wuyihua",
+    46: "member-46",
+    47: "member-47",
+    48: "member-48",
 }
 
 SCHOOL_BY_DOMAIN = {
@@ -148,14 +152,19 @@ def main() -> None:
     chosen: dict[str, tuple[Path, dict, str]] = {}
     for user in users:
         candidates = profiles.get(user["name"], [])
-        if candidates:
+        preferred_slug = MISSING_SLUGS.get(user["id"])
+        preferred_path = AUTHORS / preferred_slug / "_index.md" if preferred_slug else None
+        if preferred_path and preferred_path.exists():
+            preferred_profile, preferred_body = read_profile(preferred_path)
+            chosen[user["name"]] = (preferred_path, preferred_profile, preferred_body)
+        elif candidates:
             candidates = sorted(
                 candidates,
                 key=lambda item: any(group in (item[1].get("user_groups") or []) for group in ("毕业研究生", "访问见习生")),
             )
             chosen[user["name"]] = candidates[0]
         else:
-            slug = MISSING_SLUGS.get(user["id"], f"member-{user['id']}")
+            slug = preferred_slug or f"member-{user['id']}"
             chosen[user["name"]] = (AUTHORS / slug / "_index.md", {}, "")
 
     for user in users:
@@ -171,6 +180,9 @@ def main() -> None:
         if not avatar_path(path.parent):
             path.parent.mkdir(parents=True, exist_ok=True)
             make_cartoon_avatar(path.parent / "avatar.png", user["id"])
+
+        AVATARS.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(avatar_path(path.parent), AVATARS / f"{user['slug']}-{user['avatar']}")
 
         interests = profile.get("interests") or []
         if not interests:
@@ -201,9 +213,10 @@ def main() -> None:
     # Keep the public team page aligned with the management list while preserving old profiles.
     active_groups = {"实验室主任", "实验室教师", "实验室管理", "合作研究者", "在读博士生", "在读硕士生", "外部实习生", "本科先锋队"}
     for name, candidates in profiles.items():
-        if name in current_names:
-            continue
+        selected_path = chosen[name][0] if name in chosen else None
         for path, profile, body in candidates:
+            if path == selected_path:
+                continue
             groups = profile.get("user_groups") or []
             if active_groups.intersection(groups):
                 profile["user_groups"] = [
@@ -238,6 +251,9 @@ title: {group['name']}
 date: 2026-12-22
 priority: {index}
 summary: {group['focus']}
+authors: []
+design:
+  css_class: lab-group-page
 ---
 
 ## 小组简介
@@ -247,9 +263,13 @@ summary: {group['focus']}
 ## 研究方向
 
 {focus_items}
-## 指导老师与成员
+## 指导老师
 
-{{{{< group-members "{group['name']}" >}}}}
+{{{{< group-members "{group['name']}" "teachers" >}}}}
+
+## 小组成员
+
+{{{{< group-members "{group['name']}" "students" >}}}}
 """
         (page_dir / "index.md").write_text(page, encoding="utf-8")
 

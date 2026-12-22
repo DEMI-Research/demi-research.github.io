@@ -46,10 +46,7 @@
       "research_direction": "知识记忆小组",
       "email": "zhixuli@ruc.edu.cn",
       "groups": [
-        "知识记忆小组",
-        "多模因果小组",
-        "多模智能小组",
-        "可信检索小组"
+        "知识记忆小组"
       ],
       "is_ruc": true,
       "slug": "a_lzx",
@@ -67,12 +64,7 @@
       "title": "实验室副主任",
       "research_direction": "知识记忆小组",
       "email": "minyu@datamind-tech.com",
-      "groups": [
-        "知识记忆小组",
-        "多模因果小组",
-        "多模智能小组",
-        "可信检索小组"
-      ],
+      "groups": [],
       "is_ruc": false,
       "slug": "my",
       "people_group": "实验室管理",
@@ -858,7 +850,7 @@
       "groups": [],
       "is_ruc": true,
       "slug": "yuzhiyu",
-      "people_group": "外部实习生",
+      "people_group": "在读硕士生",
       "avatar": "avatar.png",
       "school": "中国人民大学智慧治理学院",
       "year": "2026",
@@ -875,7 +867,7 @@
       "groups": [],
       "is_ruc": true,
       "slug": "wuyihua",
-      "people_group": "外部实习生",
+      "people_group": "在读硕士生",
       "avatar": "avatar.png",
       "school": "中国人民大学智慧治理学院",
       "year": "2026",

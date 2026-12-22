@@ -3,6 +3,9 @@ title: 知识记忆小组
 date: 2026-12-22
 priority: 1
 summary: 记忆机制、知识组织、智能体记忆
+authors: []
+design:
+  css_class: lab-group-page
 ---
 
 ## 小组简介
@@ -15,6 +18,10 @@ summary: 记忆机制、知识组织、智能体记忆
 - 知识组织
 - 智能体记忆
 
-## 指导老师与成员
+## 指导老师
 
-{{< group-members "知识记忆小组" >}}
+{{< group-members "知识记忆小组" "teachers" >}}
+
+## 小组成员
+
+{{< group-members "知识记忆小组" "students" >}}

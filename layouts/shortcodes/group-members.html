@@ -1,30 +1,45 @@
 {{- $groupName := .Get 0 -}}
-{{- $users := .Site.Data.lab_snapshot.users -}}
-{{- $members := slice -}}
-{{- range $user := $users -}}
-  {{- if in $user.groups $groupName -}}
-    {{- $members = $members | append $user -}}
+{{- $section := "students" -}}
+{{- if ge (len .Params) 2 -}}{{- $section = .Get 1 -}}{{- end -}}
+{{- $teachers := slice -}}
+{{- $students := slice -}}
+{{- range .Site.Data.lab_snapshot.users -}}
+  {{- if in .groups $groupName -}}
+    {{- if or (eq .role "teacher") (eq .role "director") -}}
+      {{- $teachers = $teachers | append . -}}
+    {{- else if ne .role "deputy" -}}
+      {{- $students = $students | append . -}}
+    {{- end -}}
   {{- end -}}
 {{- end -}}
-<div class="lab-member-grid">
-  {{- range $user := $members -}}
-    {{- $authorPage := $.Site.GetPage (printf "/authors/%s" $user.slug) -}}
-    {{- $avatar := "" -}}
-    {{- with $authorPage -}}
-      {{- with .Resources.GetMatch "avatar.*" -}}
-        {{- $avatar = .RelPermalink -}}
-      {{- end -}}
-    {{- end -}}
-    <a class="lab-member-card" href="{{ "/author/" | relURL }}{{ $user.slug }}/">
-      <span class="lab-member-avatar">
-        {{- if $avatar -}}<img src="{{ $avatar }}" alt="{{ $user.name }}" loading="lazy">{{- else -}}<span>{{ substr $user.name 0 1 }}</span>{{- end -}}
+{{- $members := $students -}}
+{{- if eq $section "teachers" -}}{{- $members = $teachers -}}{{- end -}}
+{{- if eq $section "teachers" -}}
+<div class="lab-group-teachers">
+  {{- range $members -}}
+    {{- $avatar := printf "/avatars/%s-%s" .slug .avatar -}}
+    <a class="lab-group-teacher" href="{{ "/author/" | relURL }}{{ .slug }}/">
+      <span class="lab-group-avatar">
+        <img src="{{ $avatar | relURL }}" alt="{{ .name }}" width="112" height="112" loading="lazy">
       </span>
-      <span class="lab-member-copy">
-        <strong>{{ $user.name }}</strong>
-        <em>{{ $user.people_group }}</em>
-        <small>{{ delimit $user.groups " · " }}</small>
-      </span>
+      <strong>{{ .name }}</strong>
     </a>
   {{- end -}}
 </div>
+{{- else -}}
+<div class="lab-group-members">
+  {{- range $members -}}
+    {{- $avatar := printf "/avatars/%s-%s" .slug .avatar -}}
+    <div class="lab-group-member">
+      <span class="lab-group-avatar">
+        <img src="{{ $avatar | relURL }}" alt="{{ .name }}" width="144" height="144" loading="lazy">
+      </span>
+      <strong>{{ .name }}</strong>
+      {{- with .projects }}
+      <span class="lab-group-projects">参与项目：{{ delimit . "、" }}</span>
+      {{- end }}
+    </div>
+  {{- end -}}
+</div>
+{{- end -}}
 {{- if eq (len $members) 0 -}}<p class="lab-empty">成员信息正在更新。</p>{{- end -}}

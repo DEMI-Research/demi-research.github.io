@@ -3,6 +3,9 @@ title: 可信检索小组
 date: 2026-12-22
 priority: 3
 summary: 可信检索、数据安全、智能运维
+authors: []
+design:
+  css_class: lab-group-page
 ---
 
 ## 小组简介
@@ -15,6 +18,10 @@ summary: 可信检索、数据安全、智能运维
 - 数据安全
 - 智能运维
 
-## 指导老师与成员
+## 指导老师
 
-{{< group-members "可信检索小组" >}}
+{{< group-members "可信检索小组" "teachers" >}}
+
+## 小组成员
+
+{{< group-members "可信检索小组" "students" >}}

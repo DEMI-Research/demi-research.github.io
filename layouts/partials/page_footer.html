@@ -1,0 +1,15 @@
+{{ partial "page_edit" . }}
+{{ partial "tags" . }}
+{{ partial "components/page_sharer" . }}
+{{- if not (and .Params.design (eq .Params.design.css_class "lab-group-page")) }}
+{{ partial "page_author" . }}
+{{- end }}
+{{ partial "comments" . }}
+
+{{ if .Params.pager }}
+<div class="article-widget">
+  {{ partial "components/pager" . }}
+</div>
+{{ end }}
+
+{{ partial "page_related" . }}
