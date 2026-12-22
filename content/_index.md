@@ -1,25 +1,24 @@
 ---
 # Leave the homepage title empty to use the site title
 title:
-date: 2022-10-24
+date: 2026-12-22
 type: landing
 
 sections:
   - block: hero
     content:
       title: |
-        <div style="font-size: 32px; font-weight: bold;">数据工程与多模态智能实验室   </div><div style="font-size: 18px; font-weight: bold; line-height: 2.5;">Data Engineering & Multimodal Intelligence Laboratory (DEMI)</div>
+        <div style="font-size: 32px; font-weight: bold;">数据工程与多模态智能实验室</div><div style="font-size: 18px; font-weight: bold; line-height: 2.5;">Data Engineering & Multimodal Intelligence Laboratory (DEMI)</div>
       image:
         filename: 人大照片.png
       text: |
-        <font size="4">
-        中国人民大学数据工程与多模态智能实验室（简称DEMI Lab），实验室主任为李直旭，中国人民大学信息学院、智慧治理学院双聘教授，博士生导师，中国人民大学社会治理研究院（杭研院）副院长，中国人民大学社会管理与发展大数据中心主任。实验室主要从事大语言模型、知识图谱、数据工程与知识工程、数据治理、自然语言处理、多模态智能等方面的研究工作。多年来，实验室在国家自然科学基金、省部委基金和各类校企联合项目的支持下，发表了大量高水平学术论文，其中包括中国计算机学会推荐的A/B类国际会议和期刊论文200余篇，拥有专利70余项，与华为、阿里、科大讯飞等公司保持长期校企合作。已为国家与社会培养研究生40余人。</font>
+        中国人民大学数据工程与多模态智能实验室（DEMI Lab）由李直旭教授担任主任，聚焦数据工程与多模态智能，围绕知识记忆、多模因果、可信检索和多模智能四个小组开展协同研究。实验室长期关注大语言模型、知识工程、多模态推理、安全可信人工智能与智能决策，持续推进科研成果、人才培养与产业合作的融合创新。
 
   - block: collection
-    id: section-1
+    id: research-groups
     content:
-      title: 研究方向
-      subtitle: Research Directions
+      title: 科研小组
+      subtitle: Research Groups
       filters:
         folders:
           - post
@@ -32,9 +31,11 @@ sections:
 
   - block: markdown
     content:
-      title:
-      subtitle:
+      title: 本科生先锋队
+      subtitle: Undergraduate Pioneers
       text: |
-        <script type='text/javascript' id='clustrmaps' src='//cdn.clustrmaps.com/map_v2.js?cl=ffffff&w=200&t=m&d=EQlzbYG8AHpo0ulfHm23padGhx0xu5Ffpj981o6hJSo'></script>
+        当前在管理名单内、且为中国人民大学在读本科生的成员将在这里展示。暂未提供照片的成员使用统一卡通头像。
+
+        {{< pioneers >}}
 
 ---

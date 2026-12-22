@@ -1,0 +1,718 @@
+{
+  "generated_at": "2026-12-22T08:55:00+08:00",
+  "lab": {
+    "name_zh": "中国人民大学数据工程与多模态智能实验室",
+    "name_en": "Data Engineering & Multimodal Intelligence Laboratory",
+    "short_name": "DEMI Lab",
+    "director": "李直旭",
+    "overview": "DEMI Lab 聚焦数据工程与多模态智能，围绕知识记忆小组、多模因果小组、可信检索小组和多模智能小组开展协同研究，推动大模型记忆、多模态因果推理、安全可信人工智能与多模态智能等方向的融合创新。",
+    "directions": [
+      "数据工程",
+      "知识工程",
+      "记忆工程",
+      "多模态智能",
+      "多模因果",
+      "可信检索"
+    ]
+  },
+  "groups": [
+    {
+      "name": "知识记忆小组",
+      "focus": "记忆机制、知识组织、智能体记忆",
+      "description": "围绕大模型如何获取、组织与持续运用知识，研究长期记忆、群聊记忆和参数知识库等核心问题，提升智能体的知识一致性与持续学习能力。"
+    },
+    {
+      "name": "多模因果小组",
+      "focus": "多模态推理、因果发现、可解释智能",
+      "description": "面向文本、图像、图纸等异构多模态数据，研究跨模态关联与因果推理方法，探索可解释的多模态分析、检索与生成技术。"
+    },
+    {
+      "name": "可信检索小组",
+      "focus": "可信检索、数据安全、智能运维",
+      "description": "聚焦大模型在检索增强生成与数据系统中的可信性问题，研究知识可靠性、数据合成、安全评估和智能运维方法，提升系统的准确性与可验证性。"
+    },
+    {
+      "name": "多模智能小组",
+      "focus": "多模态智能、社会计算、智能决策",
+      "description": "面向文本、图像与多模态数据，融合社会计算、知识建模和智能决策方法，研究多模态智能体及其在商业智能、社会治理等场景中的应用。"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "李直旭",
+      "role": "director",
+      "title": "DEMI Lab 主任",
+      "research_direction": "知识记忆小组",
+      "email": "zhixuli@ruc.edu.cn",
+      "groups": [
+        "知识记忆小组",
+        "多模因果小组",
+        "多模智能小组",
+        "可信检索小组"
+      ],
+      "is_ruc": true,
+      "slug": "a_lzx",
+      "people_group": "实验室主任",
+      "avatar": "avatar.png"
+    },
+    {
+      "id": 2,
+      "name": "瞿剑峰",
+      "role": "teacher",
+      "title": "实验室教师",
+      "research_direction": "多模因果小组",
+      "email": "jfqu@ruc.edu.cn",
+      "groups": [
+        "多模因果小组"
+      ],
+      "is_ruc": true,
+      "slug": "qjf",
+      "people_group": "实验室教师",
+      "avatar": "avatar.png"
+    },
+    {
+      "id": 3,
+      "name": "李丝雨",
+      "role": "teacher",
+      "title": "实验室教师",
+      "research_direction": "可信检索小组",
+      "email": "siyu.li@ruc.edu.cn",
+      "groups": [
+        "可信检索小组"
+      ],
+      "is_ruc": true,
+      "slug": "lsy",
+      "people_group": "实验室教师",
+      "avatar": "avatar.png"
+    },
+    {
+      "id": 4,
+      "name": "陈彧",
+      "role": "teacher",
+      "title": "实验室教师",
+      "research_direction": "多模智能小组",
+      "email": "chenyu97@ruc.edu.cn",
+      "groups": [
+        "多模智能小组"
+      ],
+      "is_ruc": true,
+      "slug": "cy",
+      "people_group": "实验室教师",
+      "avatar": "avatar.jpg"
+    },
+    {
+      "id": 5,
+      "name": "周伟",
+      "role": "teacher",
+      "title": "实验室教师",
+      "research_direction": "知识记忆小组",
+      "email": "zhouweid@ruc.edu.cn",
+      "groups": [
+        "知识记忆小组"
+      ],
+      "is_ruc": true,
+      "slug": "zhouwei",
+      "people_group": "实验室教师",
+      "avatar": "avatar.png"
+    },
+    {
+      "id": 6,
+      "name": "闵宇",
+      "role": "deputy",
+      "title": "实验室副主任",
+      "research_direction": "知识记忆小组",
+      "email": "minyu@datamind-tech.com",
+      "groups": [
+        "知识记忆小组",
+        "多模因果小组",
+        "多模智能小组",
+        "可信检索小组"
+      ],
+      "is_ruc": false,
+      "slug": "my",
+      "people_group": "实验室管理",
+      "avatar": "avatar.png"
+    },
+    {
+      "id": 7,
+      "name": "杨强",
+      "role": "teacher",
+      "title": "实验室教师",
+      "research_direction": "知识记忆小组",
+      "email": "qiangyanghm@hotmail.com",
+      "groups": [
+        "知识记忆小组"
+      ],
+      "is_ruc": false,
+      "slug": "yq",
+      "people_group": "实验室教师",
+      "avatar": "avatar.jpg"
+    },
+    {
+      "id": 8,
+      "name": "何莹",
+      "role": "student",
+      "title": "实验室成员",
+      "research_direction": "可信检索小组",
+      "email": "yinghe23@m.fudan.edu.cn",
+      "groups": [
+        "可信检索小组"
+      ],
+      "is_ruc": false,
+      "slug": "hy",
+      "people_group": "在读博士生",
+      "avatar": "avatar.png"
+    },
+    {
+      "id": 9,
+      "name": "陈石松",
+      "role": "student",
+      "title": "实验室成员",
+      "research_direction": "可信检索小组",
+      "email": "sschen@stu.ecnu.edu.cn",
+      "groups": [
+        "可信检索小组"
+      ],
+      "is_ruc": false,
+      "slug": "css",
+      "people_group": "在读博士生",
+      "avatar": "avatar.png"
+    },
+    {
+      "id": 10,
+      "name": "刘浩宇",
+      "role": "student",
+      "title": "实验室成员",
+      "research_direction": "多模智能小组",
+      "email": "hy.liu25@ruc.edu.cn",
+      "groups": [
+        "多模智能小组"
+      ],
+      "is_ruc": true,
+      "slug": "lhy",
+      "people_group": "在读博士生",
+      "avatar": "avatar.jpg"
+    },
+    {
+      "id": 11,
+      "name": "王艺栋",
+      "role": "student",
+      "title": "实验室成员",
+      "research_direction": "多模因果小组",
+      "email": "wangyidong666@ruc.edu.cn",
+      "groups": [
+        "多模因果小组"
+      ],
+      "is_ruc": true,
+      "slug": "wyd",
+      "people_group": "在读博士生",
+      "avatar": "avatar.jpg"
+    },
+    {
+      "id": 12,
+      "name": "付亚丽",
+      "role": "student",
+      "title": "实验室成员",
+      "research_direction": "可信检索小组",
+      "email": "fuyl26@ruc.edu.cn",
+      "groups": [
+        "可信检索小组"
+      ],
+      "is_ruc": true,
+      "slug": "fyl",
+      "people_group": "在读博士生",
+      "avatar": "avatar.jpg"
+    },
+    {
+      "id": 13,
+      "name": "边宇晗",
+      "role": "student",
+      "title": "实验室成员",
+      "research_direction": "知识记忆小组",
+      "email": "xilinghuiye@ruc.edu.cn",
+      "groups": [
+        "知识记忆小组"
+      ],
+      "is_ruc": true,
+      "slug": "byh",
+      "people_group": "在读硕士生",
+      "avatar": "avatar.jpeg"
+    },
+    {
+      "id": 14,
+      "name": "刘聿青",
+      "role": "student",
+      "title": "实验室成员",
+      "research_direction": "知识记忆小组",
+      "email": "yuqing17@ruc.edu.cn",
+      "groups": [
+        "知识记忆小组"
+      ],
+      "is_ruc": true,
+      "slug": "_liuy_",
+      "people_group": "在读硕士生",
+      "avatar": "avatar.jpg"
+    },
+    {
+      "id": 15,
+      "name": "韩真",
+      "role": "student",
+      "title": "实验室成员",
+      "research_direction": "多模智能小组",
+      "email": "hanzhen1023@ruc.edu.cn",
+      "groups": [
+        "多模智能小组"
+      ],
+      "is_ruc": true,
+      "slug": "_han_",
+      "people_group": "在读硕士生",
+      "avatar": "avatar.jpg"
+    },
+    {
+      "id": 16,
+      "name": "林恩慈",
+      "role": "student",
+      "title": "实验室成员",
+      "research_direction": "知识记忆小组",
+      "email": "2310410202@student.cumtb.edu.cn",
+      "groups": [
+        "知识记忆小组"
+      ],
+      "is_ruc": false,
+      "slug": "linenci",
+      "people_group": "外部实习生",
+      "avatar": "avatar.png"
+    },
+    {
+      "id": 17,
+      "name": "晁振轩",
+      "role": "student",
+      "title": "实验室成员",
+      "research_direction": "知识记忆小组",
+      "email": "chaozx@ruc.edu.cn",
+      "groups": [
+        "知识记忆小组"
+      ],
+      "is_ruc": true,
+      "slug": "czx",
+      "people_group": "在读硕士生",
+      "avatar": "avatar.jpg"
+    },
+    {
+      "id": 18,
+      "name": "武秋侠",
+      "role": "student",
+      "title": "实验室成员",
+      "research_direction": "知识记忆小组",
+      "email": "st1101@ruc.edu.cn",
+      "groups": [
+        "知识记忆小组"
+      ],
+      "is_ruc": true,
+      "slug": "wqx",
+      "people_group": "在读硕士生",
+      "avatar": "avatar.jpg"
+    },
+    {
+      "id": 19,
+      "name": "时尚",
+      "role": "student",
+      "title": "实验室成员",
+      "research_direction": "知识记忆小组",
+      "email": "2025104467@ruc.edu.cn",
+      "groups": [
+        "知识记忆小组"
+      ],
+      "is_ruc": true,
+      "slug": "ss",
+      "people_group": "在读硕士生",
+      "avatar": "avatar.jpg"
+    },
+    {
+      "id": 20,
+      "name": "谢昊阳",
+      "role": "student",
+      "title": "实验室成员",
+      "research_direction": "可信检索小组",
+      "email": "2025104477@ruc.edu.cn",
+      "groups": [
+        "可信检索小组"
+      ],
+      "is_ruc": true,
+      "slug": "xhy",
+      "people_group": "在读硕士生",
+      "avatar": "avatar.jpg"
+    },
+    {
+      "id": 21,
+      "name": "王丽朵",
+      "role": "student",
+      "title": "实验室成员",
+      "research_direction": "知识记忆小组",
+      "email": "2025104472@ruc.edu.cn",
+      "groups": [
+        "知识记忆小组"
+      ],
+      "is_ruc": true,
+      "slug": "wld",
+      "people_group": "在读硕士生",
+      "avatar": "avatar.jpg"
+    },
+    {
+      "id": 22,
+      "name": "田博",
+      "role": "student",
+      "title": "实验室成员",
+      "research_direction": "多模因果小组",
+      "email": "2025104470@ruc.edu.cn",
+      "groups": [
+        "多模因果小组"
+      ],
+      "is_ruc": true,
+      "slug": "tb",
+      "people_group": "在读硕士生",
+      "avatar": "avatar.png"
+    },
+    {
+      "id": 23,
+      "name": "葛珩璇",
+      "role": "student",
+      "title": "实验室成员",
+      "research_direction": "知识记忆小组",
+      "email": "2025104455@ruc.edu.cn",
+      "groups": [
+        "知识记忆小组"
+      ],
+      "is_ruc": true,
+      "slug": "ghx",
+      "people_group": "在读硕士生",
+      "avatar": "avatar.jpg"
+    },
+    {
+      "id": 24,
+      "name": "陈政霖",
+      "role": "student",
+      "title": "实验室成员",
+      "research_direction": "知识记忆小组",
+      "email": "2026104512@ruc.edu.cn",
+      "groups": [
+        "知识记忆小组"
+      ],
+      "is_ruc": true,
+      "slug": "czl",
+      "people_group": "在读硕士生",
+      "avatar": "avatar.jpeg"
+    },
+    {
+      "id": 25,
+      "name": "高洺策",
+      "role": "student",
+      "title": "实验室成员",
+      "research_direction": "知识记忆小组",
+      "email": "gaomingce8@ruc.edu.cn",
+      "groups": [
+        "知识记忆小组"
+      ],
+      "is_ruc": true,
+      "slug": "gmc",
+      "people_group": "在读硕士生",
+      "avatar": "avatar.jpeg"
+    },
+    {
+      "id": 26,
+      "name": "李培硕",
+      "role": "student",
+      "title": "实验室成员",
+      "research_direction": "多模智能小组",
+      "email": "peishuoli384@ruc.edu.cn",
+      "groups": [
+        "多模智能小组"
+      ],
+      "is_ruc": true,
+      "slug": "_lip_",
+      "people_group": "在读硕士生",
+      "avatar": "avatar.jpg"
+    },
+    {
+      "id": 27,
+      "name": "刘天宇",
+      "role": "student",
+      "title": "实验室成员",
+      "research_direction": "多模因果小组",
+      "email": "2026104525@ruc.edu.cn",
+      "groups": [
+        "多模因果小组",
+        "知识记忆小组"
+      ],
+      "is_ruc": true,
+      "slug": "_liut_",
+      "people_group": "在读硕士生",
+      "avatar": "avatar.jpg"
+    },
+    {
+      "id": 28,
+      "name": "贺弘毅",
+      "role": "student",
+      "title": "实验室成员",
+      "research_direction": "知识记忆小组",
+      "email": "2026104516@ruc.edu.cn",
+      "groups": [
+        "知识记忆小组"
+      ],
+      "is_ruc": true,
+      "slug": "_he_",
+      "people_group": "在读硕士生",
+      "avatar": "avatar.jpg"
+    },
+    {
+      "id": 29,
+      "name": "赵禹哲",
+      "role": "student",
+      "title": "实验室成员",
+      "research_direction": "可信检索小组",
+      "email": "2026104545@ruc.edu.cn",
+      "groups": [
+        "可信检索小组"
+      ],
+      "is_ruc": true,
+      "slug": "_zhao_",
+      "people_group": "在读硕士生",
+      "avatar": "avatar.jpg"
+    },
+    {
+      "id": 30,
+      "name": "王泽权",
+      "role": "student",
+      "title": "实验室成员",
+      "research_direction": "可信检索小组",
+      "email": "19329175518@163.com",
+      "groups": [
+        "可信检索小组"
+      ],
+      "is_ruc": true,
+      "slug": "_wang_",
+      "people_group": "在读硕士生",
+      "avatar": "avatar.jpg"
+    },
+    {
+      "id": 31,
+      "name": "林茜",
+      "role": "student",
+      "title": "实验室成员",
+      "research_direction": "多模因果小组",
+      "email": "2026104522@ruc.edu.cn",
+      "groups": [
+        "多模因果小组"
+      ],
+      "is_ruc": true,
+      "slug": "_lin_",
+      "people_group": "在读硕士生",
+      "avatar": "avatar.jpg"
+    },
+    {
+      "id": 32,
+      "name": "陈明鑫",
+      "role": "student",
+      "title": "实验室成员",
+      "research_direction": "多模智能小组",
+      "email": "mingxinchen39@ruc.edu.cn",
+      "groups": [
+        "多模智能小组"
+      ],
+      "is_ruc": true,
+      "slug": "_chen_",
+      "people_group": "在读硕士生",
+      "avatar": "avatar.jpg"
+    },
+    {
+      "id": 33,
+      "name": "胡智勇",
+      "role": "student",
+      "title": "实验室成员",
+      "research_direction": "多模智能小组",
+      "email": "18273818617@163.com",
+      "groups": [
+        "多模智能小组"
+      ],
+      "is_ruc": true,
+      "slug": "_huzy_",
+      "people_group": "在读硕士生",
+      "avatar": "avatar.jpg"
+    },
+    {
+      "id": 34,
+      "name": "史宇龙",
+      "role": "student",
+      "title": "实验室成员",
+      "research_direction": "多模智能小组",
+      "email": "sylong@ruc.edu.cn",
+      "groups": [
+        "多模智能小组"
+      ],
+      "is_ruc": true,
+      "slug": "shiyulong",
+      "people_group": "外部实习生",
+      "avatar": "avatar.png"
+    },
+    {
+      "id": 35,
+      "name": "李泽恺",
+      "role": "student",
+      "title": "实验室成员",
+      "research_direction": "多模因果小组",
+      "email": "lzk17806192789@ruc.edu.cn",
+      "groups": [
+        "多模因果小组"
+      ],
+      "is_ruc": true,
+      "slug": "_lzk_",
+      "people_group": "在读硕士生",
+      "avatar": "avatar.jpg"
+    },
+    {
+      "id": 36,
+      "name": "刘悦迎",
+      "role": "student",
+      "title": "实验室成员",
+      "research_direction": "知识记忆小组",
+      "email": "liuyueying@emails.bjut.edu.cn",
+      "groups": [
+        "知识记忆小组"
+      ],
+      "is_ruc": false,
+      "slug": "liuyueying",
+      "people_group": "外部实习生",
+      "avatar": "avatar.png"
+    },
+    {
+      "id": 37,
+      "name": "丁月",
+      "role": "student",
+      "title": "本科生 · 外部实习生",
+      "research_direction": "多模智能小组",
+      "email": "3900173624@qq.com",
+      "groups": [
+        "多模智能小组"
+      ],
+      "is_ruc": true,
+      "slug": "_dy_",
+      "people_group": "本科先锋队",
+      "avatar": "avatar.jpg"
+    },
+    {
+      "id": 38,
+      "name": "黄清钊",
+      "role": "student",
+      "title": "本科生 · 外部实习生",
+      "research_direction": "可信检索小组",
+      "email": "bread070312@qq.com",
+      "groups": [
+        "可信检索小组"
+      ],
+      "is_ruc": true,
+      "slug": "_hqz_",
+      "people_group": "本科先锋队",
+      "avatar": "avatar.jpg"
+    },
+    {
+      "id": 39,
+      "name": "朱家沛",
+      "role": "student",
+      "title": "本科生 · 外部实习生",
+      "research_direction": "可信检索小组",
+      "email": "zhujiapei@ruc.edu.cn",
+      "groups": [
+        "可信检索小组"
+      ],
+      "is_ruc": true,
+      "slug": "_zjp_",
+      "people_group": "本科先锋队",
+      "avatar": "avatar.jpg"
+    },
+    {
+      "id": 40,
+      "name": "喻子睿",
+      "role": "student",
+      "title": "外部实习生",
+      "research_direction": "知识记忆小组",
+      "email": "zy5822@my.utexas.edu",
+      "groups": [
+        "知识记忆小组"
+      ],
+      "is_ruc": false,
+      "slug": "yuzirui",
+      "people_group": "外部实习生",
+      "avatar": "avatar.png"
+    },
+    {
+      "id": 41,
+      "name": "梁昭凯",
+      "role": "student",
+      "title": "外部实习生",
+      "research_direction": "可信检索小组",
+      "email": "1155273327@link.cuhk.edu.hk",
+      "groups": [
+        "可信检索小组"
+      ],
+      "is_ruc": false,
+      "slug": "liangzhaokai",
+      "people_group": "外部实习生",
+      "avatar": "avatar.png"
+    },
+    {
+      "id": 42,
+      "name": "董沛轩",
+      "role": "student",
+      "title": "外部实习生",
+      "research_direction": "多模智能小组",
+      "email": "peixuan.dong24@student.xjtlu.edu.cn",
+      "groups": [
+        "多模智能小组"
+      ],
+      "is_ruc": false,
+      "slug": "dongpeixuan",
+      "people_group": "外部实习生",
+      "avatar": "avatar.png"
+    },
+    {
+      "id": 43,
+      "name": "于智宇",
+      "role": "student",
+      "title": "外部实习生",
+      "research_direction": "",
+      "email": "1432747512@qq.com",
+      "groups": [],
+      "is_ruc": false,
+      "slug": "yuzhiyu",
+      "people_group": "外部实习生",
+      "avatar": "avatar.png"
+    },
+    {
+      "id": 44,
+      "name": "吴弈华",
+      "role": "student",
+      "title": "专业硕士 · 实习生",
+      "research_direction": "",
+      "email": "wuyihua55@ruc.edu.cn",
+      "groups": [],
+      "is_ruc": true,
+      "slug": "wuyihua",
+      "people_group": "在读硕士生",
+      "avatar": "avatar.png"
+    },
+    {
+      "id": 45,
+      "name": "杨皓然",
+      "role": "student",
+      "title": "本科生 · 外部实习生",
+      "research_direction": "",
+      "email": "3359790539@qq.com",
+      "groups": [],
+      "is_ruc": true,
+      "slug": "_yhr_",
+      "people_group": "本科先锋队",
+      "avatar": "avatar.png"
+    }
+  ]
+}

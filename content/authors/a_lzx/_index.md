@@ -1,81 +1,32 @@
 ---
-# Display name
 title: 李直旭
-
-# Full Name (for SEO)
 first_name: 直旭
 last_name: 李
-
-# Is this the primary user of the site?
 superuser: true
-
-# Role/position
 role: 教授，博士生导师
 grade: 1
-
-# Organizations/Affiliations
 organizations:
-  - name: 中国人民大学
-    url: 'https://www.ruc.edu.cn/'
-
-# Short bio (displayed in user profile at end of posts)
-bio: ...
-
-# interests:
-#   - 数据工程：数据治理、数据挖掘
-#   - 知识工程：知识图谱、大语言模型
-#   - 智慧治理：城市治理、行业治理
-#   - 数据智能：数据与知识双驱动的行业智能化
-
-# interests:
-#   - 数据工程：数据治理、数据挖掘
-#   - 知识工程：知识图谱、大语言模型
-#   - 智慧治理：城市治理、行业治理
-#   - 数据智能：数据与知识双驱动的行业智能化
-
-# education:
-#   courses:
-#     - course: 计算机科学，博士学位
-#       institution: 昆士兰大学
-#       year: 2013
-#     - course: 计算机软件与理论，硕士学位
-#       institution: 中国人民大学
-#       year: 2009
-#     - course: 计算机科学与技术，学士学位
-#       institution: 中国人民大学
-#       year: 2006
-
-# Social/Academic Networking
-# For available icons, see: https://docs.hugoblox.com/getting-started/page-builder/#icons
-#   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
-#   form "mailto:your-email@example.com" or "#contact" for contact widget.
+- name: 中国人民大学
+  url: https://www.ruc.edu.cn/
+bio: 研究方向：知识记忆小组、多模因果小组、多模智能小组、可信检索小组。
 social:
-  - icon: envelope
-    icon_pack: fas
-    link: 'http://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/8172c4ada4ec4952b550e76f3a120d8c.htm'
-  - icon: google-scholar
-    icon_pack: ai
-    link: https://sites.google.com/site/zhixuli
-  # - icon: github
-  #   icon_pack: fab
-  #   link: https://github.com/gcushen
-
-# Link to a PDF of your resume/CV from the About widget.
-# To enable, copy your resume/CV to `static/files/cv.pdf` and uncomment the lines below.
-# - icon: cv
-#   icon_pack: ai
-#   link: files/cv.pdf
-
-# Enter email to display Gravatar (if Gravatar enabled in Config)
+- icon: envelope
+  icon_pack: fas
+  link: http://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/8172c4ada4ec4952b550e76f3a120d8c.htm
+- icon: google-scholar
+  icon_pack: ai
+  link: https://sites.google.com/site/zhixuli
 email: ''
-
-# Highlight the author in author lists? (true/false)
 highlight_name: false
-
-# Organizational groups that you belong to (for People widget)
-#   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - 实验室主任
+- 实验室主任
+interests:
+- 记忆机制
+- 知识组织
+- 智能体记忆
+- 多模态推理
+- 因果发现
+- 可解释智能
 ---
 
 <p style="font-size: 18px;">李直旭，中国人民大学信息学院、智慧治理学院双聘教授，博士生导师，中国人民大学社会治理研究院（杭研院）副院长，中国人民大学社会管理与发展大数据中心主任，中国人民大学数据工程与多模态智能实验室主任，苏州市人工智能与社会治理技术重点实验室副主任。主要研究方向为大语言模型与智能体、知识工程与认知智能、数据治理与数据智能、智慧治理等。</p>

@@ -10,6 +10,9 @@ main:
   - name: 团队成员
     url: people
     weight: 20
+  - name: 本科生先锋队
+    url: pioneers
+    weight: 25
   - name: 毕业成员
     url: graduate
     weight: 30

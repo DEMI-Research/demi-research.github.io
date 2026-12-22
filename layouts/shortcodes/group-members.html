@@ -1,0 +1,30 @@
+{{- $groupName := .Get 0 -}}
+{{- $users := .Site.Data.lab_snapshot.users -}}
+{{- $members := slice -}}
+{{- range $user := $users -}}
+  {{- if in $user.groups $groupName -}}
+    {{- $members = $members | append $user -}}
+  {{- end -}}
+{{- end -}}
+<div class="lab-member-grid">
+  {{- range $user := $members -}}
+    {{- $authorPage := $.Site.GetPage (printf "/authors/%s" $user.slug) -}}
+    {{- $avatar := "" -}}
+    {{- with $authorPage -}}
+      {{- with .Resources.GetMatch "avatar.*" -}}
+        {{- $avatar = .RelPermalink -}}
+      {{- end -}}
+    {{- end -}}
+    <a class="lab-member-card" href="{{ "/author/" | relURL }}{{ $user.slug }}/">
+      <span class="lab-member-avatar">
+        {{- if $avatar -}}<img src="{{ $avatar }}" alt="{{ $user.name }}" loading="lazy">{{- else -}}<span>{{ substr $user.name 0 1 }}</span>{{- end -}}
+      </span>
+      <span class="lab-member-copy">
+        <strong>{{ $user.name }}</strong>
+        <em>{{ $user.people_group }}</em>
+        <small>{{ delimit $user.groups " · " }}</small>
+      </span>
+    </a>
+  {{- end -}}
+</div>
+{{- if eq (len $members) 0 -}}<p class="lab-empty">成员信息正在更新。</p>{{- end -}}

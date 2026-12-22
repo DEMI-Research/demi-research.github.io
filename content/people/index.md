@@ -17,6 +17,7 @@ sections:
           - 合作研究者
           - 在读博士生
           - 在读硕士生
+          - 外部实习生
           - 本科先锋队
       sort_by: Params.grade
       sort_ascending: true
