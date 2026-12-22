@@ -3,12 +3,10 @@ title: 朱家沛
 first_name: 家沛
 last_name: 朱
 superuser: false
-role: 25级本科
+role: 本科（人大）
 grade: 1
 organizations:
-- name: 中国人民大学
-  url: https://www.ruc.edu.cn
-- name: 智慧治理学院
+- name: 中国人民大学智慧治理学院
 bio: 研究方向：可信检索小组。
 interests:
 - 可信检索

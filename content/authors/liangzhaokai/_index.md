@@ -3,7 +3,7 @@ title: 梁昭凯
 first_name: 昭凯
 last_name: 梁
 superuser: false
-role: 外部实习生
+role: 实习生
 organizations:
 - name: 香港中文大学
 bio: 研究方向：可信检索小组。

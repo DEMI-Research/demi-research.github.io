@@ -3,11 +3,10 @@ title: 杨强
 first_name: 强
 last_name: 杨
 superuser: false
-role: 博士后<br><br>佛罗里达大学
+role: 讲师
 grade: 2
 organizations:
-- name: 佛罗里达大学
-  url: https://www.ufl.edu/
+- name: 书山智能公司+佛罗里达大学
 bio: 研究方向：知识记忆小组。
 interests:
 - 大语言模型（LLMs）

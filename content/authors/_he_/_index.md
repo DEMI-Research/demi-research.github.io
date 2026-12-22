@@ -3,13 +3,10 @@ title: 贺弘毅
 first_name: 弘毅
 last_name: 贺
 superuser: false
-role: 26级专硕
+role: 专业硕士
 grade: 26
 organizations:
-- name: 中国人民大学
-  url: https://www.ruc.edu.cn
-- name: 智慧治理学院
-  url: ''
+- name: 中国人民大学智慧治理学院
 bio: 研究方向：知识记忆小组。
 interests:
 - 记忆机制

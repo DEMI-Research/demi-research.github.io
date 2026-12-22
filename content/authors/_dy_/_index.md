@@ -3,12 +3,10 @@ title: 丁月
 first_name: 月
 last_name: 丁
 superuser: false
-role: 25级本科
+role: 本科（人大）
 grade: 1
 organizations:
-- name: 中国人民大学
-  url: https://www.ruc.edu.cn
-- name: 中法学院
+- name: 中国人民大学中法学院
 bio: 研究方向：多模智能小组。
 interests:
 - 多模态智能

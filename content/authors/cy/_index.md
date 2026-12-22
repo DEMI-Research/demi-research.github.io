@@ -3,11 +3,10 @@ title: 陈彧
 first_name: 彧
 last_name: 陈
 superuser: false
-role: 讲师、硕士生导师
+role: 讲师
 grade: 3
 organizations:
-- name: 中国人民大学
-  url: https://www.ruc.edu.cn
+- name: 中国人民大学智慧治理学院
 bio: 研究方向：多模智能小组。
 interests:
 - 多模态智能

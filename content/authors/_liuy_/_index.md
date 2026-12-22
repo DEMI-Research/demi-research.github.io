@@ -3,13 +3,10 @@ title: 刘聿青
 first_name: 聿青
 last_name: 刘
 superuser: false
-role: 26级学硕
+role: 学术硕士
 grade: 26
 organizations:
-- name: 中国人民大学
-  url: https://www.ruc.edu.cn
-- name: 信息学院
-  url: ''
+- name: 中国人民大学信息学院
 bio: 研究方向：知识记忆小组。
 interests:
 - 记忆机制

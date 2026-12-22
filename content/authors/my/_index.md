@@ -3,9 +3,10 @@ title: 闵宇
 first_name: 宇
 last_name: 闵
 superuser: false
-role: 常务副主任、产研负责人
+role: 实验室副主任
 grade: 4
-organizations: []
+organizations:
+- name: 苏州得觅公司+人大杭研院
 bio: 研究方向：知识记忆小组、多模因果小组、多模智能小组、可信检索小组。
 interests:
 - 记忆机制

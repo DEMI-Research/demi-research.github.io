@@ -3,12 +3,10 @@ title: 边宇晗
 first_name: 宇晗
 last_name: 边
 superuser: false
-role: 26级学硕
+role: 学术硕士
 grade: 25.5
 organizations:
-- name: 中国人民大学
-  url: https://www.ruc.edu.cn
-- name: 信息学院
+- name: 中国人民大学信息学院
 bio: 研究方向：知识记忆小组。
 interests:
 - 大语言模型（LLMs）

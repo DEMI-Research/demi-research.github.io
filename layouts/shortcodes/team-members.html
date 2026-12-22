@@ -20,7 +20,8 @@
 {{- $studentUsers := slice -}}
 {{- range $user := $users -}}{{- if eq $user.people_group "本科先锋队" -}}{{- $studentUsers = $studentUsers | append $user -}}{{- end -}}{{- end -}}
 {{- range $user := $users -}}{{- if eq $user.people_group "外部实习生" -}}{{- $studentUsers = $studentUsers | append $user -}}{{- end -}}{{- end -}}
-{{- $sections = $sections | append (dict "title" "本科生先锋队与外部实习生" "users" $studentUsers) -}}
+{{- $studentUsers = sort $studentUsers "display_order" "asc" -}}
+{{- $sections = $sections | append (dict "title" "实习人员" "users" $studentUsers) -}}
 <div class="lab-team">
   {{ range $section := $sections }}
   {{ if $section.users }}
@@ -39,6 +40,7 @@
         </a>
         <div class="portrait-title">
           <h2><a href="{{ "/author/" | relURL }}{{ $user.slug }}/">{{ $user.name }}</a></h2>
+          {{ with $user.display_identity }}<h3>{{ . }}</h3>{{ end }}
         </div>
       </div>
       {{ end }}

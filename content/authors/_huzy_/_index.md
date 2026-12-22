@@ -3,13 +3,10 @@ title: 胡智勇
 first_name: 智勇
 last_name: 胡
 superuser: false
-role: 26级专硕
+role: 专业硕士
 grade: 26
 organizations:
-- name: 中国人民大学
-  url: https://www.ruc.edu.cn
-- name: 智慧治理学院
-  url: ''
+- name: 中国人民大学智慧治理学院
 bio: 研究方向：多模智能小组。
 interests:
 - 多模态智能

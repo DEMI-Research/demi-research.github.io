@@ -3,9 +3,9 @@ title: 周伟
 first_name: 伟
 last_name: 周
 superuser: false
-role: 实验室教师
+role: 讲师
 organizations:
-- name: 中国人民大学
+- name: 中国人民大学智慧治理学院
 bio: 研究方向：知识记忆小组。
 interests:
 - 记忆机制

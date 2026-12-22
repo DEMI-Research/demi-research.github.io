@@ -3,12 +3,10 @@ title: 田博
 first_name: 博
 last_name: 田
 superuser: false
-role: 25级专硕
+role: 专业硕士
 grade: 25
 organizations:
-- name: 中国人民大学
-  url: https://www.ruc.edu.cn
-- name: 智慧治理学院
+- name: 中国人民大学智慧治理学院
 bio: 研究方向：多模因果小组。
 interests:
 - 大语言模型（LLMs）

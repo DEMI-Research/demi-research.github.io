@@ -3,11 +3,10 @@ title: 杨皓然
 first_name: 皓然
 last_name: 杨
 superuser: false
-role: 24级本科生
+role: 本科（人大）
 grade: 24
 organizations:
-- name: 中国人民大学
-  url: https://www.ruc.edu.cn
+- name: 中国人民大学中法学院
 bio: 研究方向：待更新。
 interests: []
 education: null

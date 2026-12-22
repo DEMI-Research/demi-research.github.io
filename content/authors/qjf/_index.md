@@ -3,10 +3,10 @@ title: 瞿剑峰
 first_name: 剑峰
 last_name: 瞿
 superuser: false
-role: 副主任、副教授、硕士生导师
+role: 副教授
 grade: 1
 organizations:
-- name: 中国人民大学
+- name: 中国人民大学智慧治理学院
 bio: 研究方向：多模因果小组。
 interests:
 - 信息抽取

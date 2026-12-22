@@ -3,10 +3,10 @@ title: 李丝雨
 first_name: 丝雨
 last_name: 李
 superuser: false
-role: 讲师、硕士生导师
+role: 讲师
 grade: 2
 organizations:
-- name: 中国人民大学
+- name: 中国人民大学智慧治理学院
 bio: 研究方向：可信检索小组。
 interests:
 - 可信检索

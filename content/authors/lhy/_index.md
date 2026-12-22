@@ -3,12 +3,10 @@ title: 刘浩宇
 first_name: 浩宇
 last_name: 刘
 superuser: false
-role: 25级博士
+role: 学术博士
 grade: 25
 organizations:
-- name: 中国人民大学
-  url: https://www.ruc.edu.cn
-- name: 信息学院
+- name: 中国人民大学信息学院
 bio: 研究方向：多模智能小组。
 interests:
 - 大语言模型（LLMs）

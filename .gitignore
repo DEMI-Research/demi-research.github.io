@@ -8,5 +8,6 @@ public/
 preview-new/
 preview-v2/
 preview-v3/
+.sync-materials/
 __pycache__/
 assets/jsconfig.json

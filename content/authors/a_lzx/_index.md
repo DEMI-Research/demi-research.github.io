@@ -3,14 +3,12 @@ title: 李直旭
 first_name: 直旭
 last_name: 李
 superuser: true
-
 design:
   css_class: lab-director-page
-role: 教授，博士生导师
+role: 教授、实验室主任
 grade: 1
 organizations:
-- name: 中国人民大学
-  url: https://www.ruc.edu.cn/
+- name: 中国人民大学信息学院
 bio: 研究方向：知识记忆小组、多模因果小组、多模智能小组、可信检索小组。
 social:
 - icon: envelope

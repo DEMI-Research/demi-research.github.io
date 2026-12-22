@@ -3,12 +3,10 @@ title: 王艺栋
 first_name: 艺栋
 last_name: 王
 superuser: false
-role: 26级博士
+role: 学术博士
 grade: 26
 organizations:
-- name: 中国人民大学
-  url: https://www.ruc.edu.cn
-- name: 信息学院
+- name: 中国人民大学信息学院
 bio: 研究方向：多模因果小组。
 interests:
 - 多模态推理
