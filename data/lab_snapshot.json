@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:35:00+08:00",
+  "generated_at": "2026-12-23T22:50:00+08:00",
   "lab": {
     "name_zh": "中国人民大学数据工程与多模态智能实验室",
     "name_en": "Data Engineering & Multimodal Intelligence Laboratory",
@@ -46,7 +46,8 @@
       "research_direction": "知识记忆小组",
       "email": "zhixuli@ruc.edu.cn",
       "groups": [
-        "知识记忆小组"
+        "知识记忆小组",
+        "多模智能小组"
       ],
       "is_ruc": true,
       "slug": "a_lzx",
@@ -309,9 +310,7 @@
       "title": "专业硕士",
       "research_direction": "知识记忆小组",
       "email": "st1101@ruc.edu.cn",
-      "groups": [
-        "知识记忆小组"
-      ],
+      "groups": [],
       "is_ruc": true,
       "slug": "wqx",
       "people_group": "在读硕士生",
@@ -328,9 +327,7 @@
       "title": "专业硕士",
       "research_direction": "知识记忆小组",
       "email": "2025104467@ruc.edu.cn",
-      "groups": [
-        "知识记忆小组"
-      ],
+      "groups": [],
       "is_ruc": true,
       "slug": "ss",
       "people_group": "在读硕士生",
@@ -366,9 +363,7 @@
       "title": "专业硕士",
       "research_direction": "知识记忆小组",
       "email": "2025104472@ruc.edu.cn",
-      "groups": [
-        "知识记忆小组"
-      ],
+      "groups": [],
       "is_ruc": true,
       "slug": "wld",
       "people_group": "在读硕士生",
@@ -385,9 +380,7 @@
       "title": "专业硕士",
       "research_direction": "多模因果小组",
       "email": "2025104470@ruc.edu.cn",
-      "groups": [
-        "多模因果小组"
-      ],
+      "groups": [],
       "is_ruc": true,
       "slug": "tb",
       "people_group": "在读硕士生",
@@ -404,9 +397,7 @@
       "title": "专业硕士",
       "research_direction": "知识记忆小组",
       "email": "2025104455@ruc.edu.cn",
-      "groups": [
-        "知识记忆小组"
-      ],
+      "groups": [],
       "is_ruc": true,
       "slug": "ghx",
       "people_group": "在读硕士生",
@@ -462,7 +453,8 @@
       "research_direction": "多模智能小组",
       "email": "hanzhen1023@ruc.edu.cn",
       "groups": [
-        "多模智能小组"
+        "多模智能小组",
+        "可信检索小组"
       ],
       "is_ruc": true,
       "slug": "_han_",
@@ -558,7 +550,7 @@
       "research_direction": "知识记忆小组",
       "email": "2026104516@ruc.edu.cn",
       "groups": [
-        "知识记忆小组"
+        "可信检索小组"
       ],
       "is_ruc": true,
       "slug": "_he_",
@@ -729,7 +721,7 @@
       "research_direction": "多模智能小组",
       "email": "3900173624@qq.com",
       "groups": [
-        "多模智能小组"
+        "知识记忆小组"
       ],
       "is_ruc": true,
       "slug": "_dy_",
@@ -882,7 +874,8 @@
       "research_direction": "可信检索小组",
       "email": "1155273327@link.cuhk.edu.hk",
       "groups": [
-        "可信检索小组"
+        "可信检索小组",
+        "知识记忆小组"
       ],
       "is_ruc": false,
       "slug": "liangzhaokai",
@@ -919,9 +912,7 @@
       "title": "实习生",
       "research_direction": "多模智能小组",
       "email": "peixuan.dong24@student.xjtlu.edu.cn",
-      "groups": [
-        "多模智能小组"
-      ],
+      "groups": [],
       "is_ruc": false,
       "slug": "dongpeixuan",
       "people_group": "外部实习生",
