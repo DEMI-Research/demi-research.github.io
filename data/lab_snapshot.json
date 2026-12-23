@@ -308,7 +308,7 @@
       "name": "武秋侠",
       "role": "student",
       "title": "专业硕士",
-      "research_direction": "知识记忆小组",
+      "research_direction": "",
       "email": "st1101@ruc.edu.cn",
       "groups": [],
       "is_ruc": true,
@@ -325,7 +325,7 @@
       "name": "时尚",
       "role": "student",
       "title": "专业硕士",
-      "research_direction": "知识记忆小组",
+      "research_direction": "",
       "email": "2025104467@ruc.edu.cn",
       "groups": [],
       "is_ruc": true,
@@ -361,7 +361,7 @@
       "name": "王丽朵",
       "role": "student",
       "title": "专业硕士",
-      "research_direction": "知识记忆小组",
+      "research_direction": "",
       "email": "2025104472@ruc.edu.cn",
       "groups": [],
       "is_ruc": true,
@@ -378,7 +378,7 @@
       "name": "田博",
       "role": "student",
       "title": "专业硕士",
-      "research_direction": "多模因果小组",
+      "research_direction": "",
       "email": "2025104470@ruc.edu.cn",
       "groups": [],
       "is_ruc": true,
@@ -395,7 +395,7 @@
       "name": "葛珩璇",
       "role": "student",
       "title": "专业硕士",
-      "research_direction": "知识记忆小组",
+      "research_direction": "",
       "email": "2025104455@ruc.edu.cn",
       "groups": [],
       "is_ruc": true,
@@ -547,7 +547,7 @@
       "name": "贺弘毅",
       "role": "student",
       "title": "专业硕士",
-      "research_direction": "知识记忆小组",
+      "research_direction": "可信检索小组",
       "email": "2026104516@ruc.edu.cn",
       "groups": [
         "可信检索小组"
@@ -718,7 +718,7 @@
       "name": "丁月",
       "role": "student",
       "title": "本科（人大）",
-      "research_direction": "多模智能小组",
+      "research_direction": "知识记忆小组",
       "email": "3900173624@qq.com",
       "groups": [
         "知识记忆小组"
@@ -764,7 +764,8 @@
       "is_ruc": true,
       "role": "student",
       "slug": "member-46",
-      "avatar": "avatar.png"
+      "avatar": "avatar.png",
+      "research_direction": ""
     },
     {
       "id": 38,
@@ -798,7 +799,8 @@
       "is_ruc": true,
       "role": "student",
       "slug": "member-47",
-      "avatar": "avatar.jpg"
+      "avatar": "avatar.jpg",
+      "research_direction": ""
     },
     {
       "id": 48,
@@ -813,7 +815,8 @@
       "is_ruc": true,
       "role": "student",
       "slug": "member-48",
-      "avatar": "avatar.png"
+      "avatar": "avatar.png",
+      "research_direction": ""
     },
     {
       "id": 45,
@@ -910,7 +913,7 @@
       "name": "董沛轩",
       "role": "student",
       "title": "实习生",
-      "research_direction": "多模智能小组",
+      "research_direction": "",
       "email": "peixuan.dong24@student.xjtlu.edu.cn",
       "groups": [],
       "is_ruc": false,
