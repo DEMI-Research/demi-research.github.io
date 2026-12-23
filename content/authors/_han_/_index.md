@@ -3,7 +3,7 @@ title: 韩真
 first_name: 真
 last_name: 韩
 superuser: false
-role: 专业硕士
+role: 2026级专业硕士<br><br>中国人民大学信息学院
 grade: 26
 organizations:
 - name: 中国人民大学信息学院
@@ -16,4 +16,5 @@ email: ''
 highlight_name: false
 user_groups:
 - 在读硕士生
+display_order: 23
 ---

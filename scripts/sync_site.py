@@ -142,6 +142,23 @@ def school_from_email(email: str) -> str:
     return ""
 
 
+def display_role(user: dict) -> str:
+    """Format a two-line identity matching the graduate members section."""
+    identity = user.get("display_identity") or user.get("title") or "实验室成员"
+    school = user.get("school", "")
+    short_school = {
+        "中国人民大学信息学院": "人大信息学院",
+        "中国人民大学智慧治理学院": "人大智慧治理学院",
+        "中国人民大学中法学院": "人大中法学院",
+    }.get(school, "")
+    prefix = short_school or school
+    if prefix and identity.startswith(prefix + " "):
+        identity = identity[len(prefix) + 1 :].strip()
+    if school and school not in identity:
+        return f"{identity}<br><br>{school}"
+    return identity
+
+
 def people_group(user: dict, profile: dict | None) -> str:
     role = user["role"]
     if role == "director":
@@ -150,6 +167,8 @@ def people_group(user: dict, profile: dict | None) -> str:
         return "实验室教师"
     if role == "deputy":
         return "实验室管理"
+    if user.get("people_group") in ("在读博士生", "在读硕士生", "本科先锋队", "外部实习生"):
+        return user["people_group"]
     existing = (profile or {}).get("user_groups") or []
     for group in ("在读博士生", "在读硕士生", "本科先锋队", "外部实习生"):
         if group in existing:
@@ -232,7 +251,6 @@ def main() -> None:
                     focus.extend([part.strip() for part in definition["focus"].replace("，", "、").split("、") if part.strip()])
             interests = list(dict.fromkeys(focus))[:6]
 
-        role_text = profile.get("role") if profile and profile.get("role") not in (None, "", "实验室成员") else user.get("title") or "实验室成员"
         bio = profile.get("bio") if profile and profile.get("bio") not in (None, "", "...", "略") else f"研究方向：{'、'.join(user.get('groups') or ['待更新'])}。"
 
         updated = dict(profile)
@@ -241,16 +259,17 @@ def main() -> None:
             "first_name": user["name"][1:] if len(user["name"]) > 1 else user["name"],
             "last_name": user["name"][0],
             "superuser": user["role"] == "director",
-            "role": role_text,
+            "role": display_role(user),
+            "display_order": user.get("display_order", 0),
             "organizations": orgs,
             "bio": bio,
             "interests": interests,
-            "user_groups": [group],
+            "user_groups": ["实习人员"] if group in ("本科先锋队", "外部实习生") else [group],
         })
         write_profile(path, updated, body)
 
     # Keep the public team page aligned with the management list while preserving old profiles.
-    active_groups = {"实验室主任", "实验室教师", "实验室管理", "合作研究者", "在读博士生", "在读硕士生", "外部实习生", "本科先锋队"}
+    active_groups = {"实验室主任", "实验室教师", "实验室管理", "合作研究者", "在读博士生", "在读硕士生", "实习人员", "外部实习生", "本科先锋队"}
     for name, candidates in profiles.items():
         selected_path = chosen[name][0] if name in chosen else None
         for path, profile, body in candidates:

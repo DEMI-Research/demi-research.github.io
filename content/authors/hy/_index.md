@@ -3,7 +3,7 @@ title: 何莹
 first_name: 莹
 last_name: 何
 superuser: false
-role: 学术博士
+role: 2023级学术博士<br><br>复旦大学
 grade: 23
 organizations:
 - name: 复旦大学
@@ -17,6 +17,7 @@ email: ''
 highlight_name: false
 user_groups:
 - 在读博士生
+display_order: 8
 ---
 
 略

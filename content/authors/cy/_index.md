@@ -3,7 +3,7 @@ title: 陈彧
 first_name: 彧
 last_name: 陈
 superuser: false
-role: 讲师
+role: 讲师<br><br>中国人民大学智慧治理学院
 grade: 3
 organizations:
 - name: 中国人民大学智慧治理学院
@@ -18,6 +18,7 @@ email: ''
 highlight_name: false
 user_groups:
 - 实验室教师
+display_order: 5
 ---
 
 ...

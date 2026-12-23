@@ -3,7 +3,7 @@ title: 闵宇
 first_name: 宇
 last_name: 闵
 superuser: false
-role: 实验室副主任
+role: 实验室副主任<br><br>苏州得觅公司+人大杭研院
 grade: 4
 organizations:
 - name: 苏州得觅公司+人大杭研院
@@ -21,4 +21,5 @@ email: ''
 highlight_name: false
 user_groups:
 - 实验室管理
+display_order: 2
 ---

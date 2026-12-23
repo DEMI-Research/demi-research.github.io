@@ -3,7 +3,7 @@ title: 陈石松
 first_name: 石松
 last_name: 陈
 superuser: false
-role: 学术博士
+role: 2022级学术博士<br><br>华东师范大学
 grade: 22
 organizations:
 - name: 华东师范大学
@@ -17,6 +17,7 @@ email: ''
 highlight_name: false
 user_groups:
 - 在读博士生
+display_order: 9
 ---
 
 略

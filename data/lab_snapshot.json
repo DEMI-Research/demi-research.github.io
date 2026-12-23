@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:05:00+08:00",
+  "generated_at": "2026-12-23T08:35:00+08:00",
   "lab": {
     "name_zh": "中国人民大学数据工程与多模态智能实验室",
     "name_en": "Data Engineering & Multimodal Intelligence Laboratory",
@@ -87,7 +87,7 @@
       "is_ruc": true,
       "slug": "qjf",
       "people_group": "实验室教师",
-      "avatar": "avatar.png",
+      "avatar": "avatar.jpg",
       "school": "中国人民大学智慧治理学院",
       "year": "-",
       "display_identity": "副教授",
@@ -106,7 +106,7 @@
       "is_ruc": true,
       "slug": "lsy",
       "people_group": "实验室教师",
-      "avatar": "avatar.png",
+      "avatar": "avatar.jpg",
       "school": "中国人民大学智慧治理学院",
       "year": "-",
       "display_identity": "讲师",
@@ -284,23 +284,137 @@
       "display_order": 13
     },
     {
-      "id": 36,
-      "name": "刘悦迎",
+      "id": 17,
+      "name": "晁振轩",
       "role": "student",
-      "title": "联培专业硕士",
+      "title": "专业硕士",
       "research_direction": "知识记忆小组",
-      "email": "liuyueying@emails.bjut.edu.cn",
+      "email": "chaozx@ruc.edu.cn",
       "groups": [
         "知识记忆小组"
       ],
       "is_ruc": true,
-      "slug": "liuyueying",
+      "slug": "czx",
+      "people_group": "在读硕士生",
+      "avatar": "avatar.png",
+      "school": "中国人民大学智慧治理学院",
+      "year": "2025",
+      "display_identity": "人大智慧治理学院 2025级专业硕士",
+      "display_order": 14
+    },
+    {
+      "id": 18,
+      "name": "武秋侠",
+      "role": "student",
+      "title": "专业硕士",
+      "research_direction": "知识记忆小组",
+      "email": "st1101@ruc.edu.cn",
+      "groups": [
+        "知识记忆小组"
+      ],
+      "is_ruc": true,
+      "slug": "wqx",
+      "people_group": "在读硕士生",
+      "avatar": "avatar.png",
+      "school": "中国人民大学智慧治理学院",
+      "year": "2025",
+      "display_identity": "人大智慧治理学院 2025级专业硕士",
+      "display_order": 15
+    },
+    {
+      "id": 19,
+      "name": "时尚",
+      "role": "student",
+      "title": "专业硕士",
+      "research_direction": "知识记忆小组",
+      "email": "2025104467@ruc.edu.cn",
+      "groups": [
+        "知识记忆小组"
+      ],
+      "is_ruc": true,
+      "slug": "ss",
       "people_group": "在读硕士生",
       "avatar": "avatar.jpg",
       "school": "中国人民大学智慧治理学院",
-      "year": "2027",
-      "display_identity": "人大智慧治理学院 2027级联培专业硕士",
-      "display_order": 25
+      "year": "2025",
+      "display_identity": "人大智慧治理学院 2025级专业硕士",
+      "display_order": 16
+    },
+    {
+      "id": 20,
+      "name": "谢昊阳",
+      "role": "student",
+      "title": "专业硕士",
+      "research_direction": "可信检索小组",
+      "email": "2025104477@ruc.edu.cn",
+      "groups": [
+        "可信检索小组"
+      ],
+      "is_ruc": true,
+      "slug": "xhy",
+      "people_group": "在读硕士生",
+      "avatar": "avatar.png",
+      "school": "中国人民大学智慧治理学院",
+      "year": "2025",
+      "display_identity": "人大智慧治理学院 2025级专业硕士",
+      "display_order": 17
+    },
+    {
+      "id": 21,
+      "name": "王丽朵",
+      "role": "student",
+      "title": "专业硕士",
+      "research_direction": "知识记忆小组",
+      "email": "2025104472@ruc.edu.cn",
+      "groups": [
+        "知识记忆小组"
+      ],
+      "is_ruc": true,
+      "slug": "wld",
+      "people_group": "在读硕士生",
+      "avatar": "avatar.jpg",
+      "school": "中国人民大学智慧治理学院",
+      "year": "2025",
+      "display_identity": "人大智慧治理学院 2025级专业硕士",
+      "display_order": 18
+    },
+    {
+      "id": 22,
+      "name": "田博",
+      "role": "student",
+      "title": "专业硕士",
+      "research_direction": "多模因果小组",
+      "email": "2025104470@ruc.edu.cn",
+      "groups": [
+        "多模因果小组"
+      ],
+      "is_ruc": true,
+      "slug": "tb",
+      "people_group": "在读硕士生",
+      "avatar": "avatar.png",
+      "school": "中国人民大学智慧治理学院",
+      "year": "2025",
+      "display_identity": "人大智慧治理学院 2025级专业硕士",
+      "display_order": 19
+    },
+    {
+      "id": 23,
+      "name": "葛珩璇",
+      "role": "student",
+      "title": "专业硕士",
+      "research_direction": "知识记忆小组",
+      "email": "2025104455@ruc.edu.cn",
+      "groups": [
+        "知识记忆小组"
+      ],
+      "is_ruc": true,
+      "slug": "ghx",
+      "people_group": "在读硕士生",
+      "avatar": "avatar.png",
+      "school": "中国人民大学智慧治理学院",
+      "year": "2025",
+      "display_identity": "人大智慧治理学院 2025级专业硕士",
+      "display_order": 20
     },
     {
       "id": 13,
@@ -319,7 +433,7 @@
       "school": "中国人民大学信息学院",
       "year": "2026",
       "display_identity": "人大信息学院 2026级学术硕士",
-      "display_order": 8
+      "display_order": 21
     },
     {
       "id": 14,
@@ -338,7 +452,7 @@
       "school": "中国人民大学信息学院",
       "year": "2026",
       "display_identity": "人大信息学院 2026级学术硕士",
-      "display_order": 9
+      "display_order": 22
     },
     {
       "id": 15,
@@ -357,7 +471,7 @@
       "school": "中国人民大学信息学院",
       "year": "2026",
       "display_identity": "人大信息学院 2026级专业硕士",
-      "display_order": 10
+      "display_order": 23
     },
     {
       "id": 24,
@@ -376,7 +490,7 @@
       "school": "中国人民大学智慧治理学院",
       "year": "2026",
       "display_identity": "人大智慧治理学院 2026级专业硕士",
-      "display_order": 11
+      "display_order": 24
     },
     {
       "id": 25,
@@ -395,7 +509,7 @@
       "school": "中国人民大学智慧治理学院",
       "year": "2026",
       "display_identity": "人大智慧治理学院 2026级专业硕士",
-      "display_order": 12
+      "display_order": 25
     },
     {
       "id": 26,
@@ -414,7 +528,7 @@
       "school": "中国人民大学智慧治理学院",
       "year": "2026",
       "display_identity": "人大智慧治理学院 2026级专业硕士",
-      "display_order": 13
+      "display_order": 26
     },
     {
       "id": 27,
@@ -434,7 +548,7 @@
       "school": "中国人民大学智慧治理学院",
       "year": "2026",
       "display_identity": "人大智慧治理学院 2026级专业硕士",
-      "display_order": 14
+      "display_order": 27
     },
     {
       "id": 28,
@@ -453,7 +567,7 @@
       "school": "中国人民大学智慧治理学院",
       "year": "2026",
       "display_identity": "人大智慧治理学院 2026级专业硕士",
-      "display_order": 15
+      "display_order": 28
     },
     {
       "id": 29,
@@ -472,7 +586,7 @@
       "school": "中国人民大学智慧治理学院",
       "year": "2026",
       "display_identity": "人大智慧治理学院 2026级专业硕士",
-      "display_order": 16
+      "display_order": 29
     },
     {
       "id": 30,
@@ -491,7 +605,7 @@
       "school": "中国人民大学智慧治理学院",
       "year": "2026",
       "display_identity": "人大智慧治理学院 2026级专业硕士",
-      "display_order": 17
+      "display_order": 30
     },
     {
       "id": 31,
@@ -510,7 +624,7 @@
       "school": "中国人民大学智慧治理学院",
       "year": "2026",
       "display_identity": "人大智慧治理学院 2026级专业硕士",
-      "display_order": 18
+      "display_order": 31
     },
     {
       "id": 32,
@@ -529,7 +643,7 @@
       "school": "中国人民大学智慧治理学院",
       "year": "2026",
       "display_identity": "人大智慧治理学院 2026级专业硕士",
-      "display_order": 19
+      "display_order": 32
     },
     {
       "id": 33,
@@ -548,7 +662,7 @@
       "school": "中国人民大学智慧治理学院",
       "year": "2026",
       "display_identity": "人大智慧治理学院 2026级专业硕士",
-      "display_order": 20
+      "display_order": 33
     },
     {
       "id": 34,
@@ -567,7 +681,7 @@
       "school": "中国人民大学智慧治理学院",
       "year": "2026",
       "display_identity": "人大智慧治理学院 2026级专业硕士",
-      "display_order": 21
+      "display_order": 34
     },
     {
       "id": 35,
@@ -586,140 +700,26 @@
       "school": "中国人民大学智慧治理学院",
       "year": "2026",
       "display_identity": "人大智慧治理学院 2026级学术硕士",
-      "display_order": 22
+      "display_order": 35
     },
     {
-      "id": 17,
-      "name": "晁振轩",
+      "id": 36,
+      "name": "刘悦迎",
       "role": "student",
-      "title": "专业硕士",
+      "title": "联培专业硕士",
       "research_direction": "知识记忆小组",
-      "email": "chaozx@ruc.edu.cn",
+      "email": "liuyueying@emails.bjut.edu.cn",
       "groups": [
         "知识记忆小组"
       ],
       "is_ruc": true,
-      "slug": "czx",
-      "people_group": "在读硕士生",
-      "avatar": "avatar.png",
-      "school": "中国人民大学智慧治理学院",
-      "year": "2025",
-      "display_identity": "人大智慧治理学院 2025级专业硕士",
-      "display_order": 1
-    },
-    {
-      "id": 18,
-      "name": "武秋侠",
-      "role": "student",
-      "title": "专业硕士",
-      "research_direction": "知识记忆小组",
-      "email": "st1101@ruc.edu.cn",
-      "groups": [
-        "知识记忆小组"
-      ],
-      "is_ruc": true,
-      "slug": "wqx",
-      "people_group": "在读硕士生",
-      "avatar": "avatar.png",
-      "school": "中国人民大学智慧治理学院",
-      "year": "2025",
-      "display_identity": "人大智慧治理学院 2025级专业硕士",
-      "display_order": 2
-    },
-    {
-      "id": 19,
-      "name": "时尚",
-      "role": "student",
-      "title": "专业硕士",
-      "research_direction": "知识记忆小组",
-      "email": "2025104467@ruc.edu.cn",
-      "groups": [
-        "知识记忆小组"
-      ],
-      "is_ruc": true,
-      "slug": "ss",
+      "slug": "liuyueying",
       "people_group": "在读硕士生",
       "avatar": "avatar.jpg",
       "school": "中国人民大学智慧治理学院",
-      "year": "2025",
-      "display_identity": "人大智慧治理学院 2025级专业硕士",
-      "display_order": 3
-    },
-    {
-      "id": 20,
-      "name": "谢昊阳",
-      "role": "student",
-      "title": "专业硕士",
-      "research_direction": "可信检索小组",
-      "email": "2025104477@ruc.edu.cn",
-      "groups": [
-        "可信检索小组"
-      ],
-      "is_ruc": true,
-      "slug": "xhy",
-      "people_group": "在读硕士生",
-      "avatar": "avatar.png",
-      "school": "中国人民大学智慧治理学院",
-      "year": "2025",
-      "display_identity": "人大智慧治理学院 2025级专业硕士",
-      "display_order": 4
-    },
-    {
-      "id": 21,
-      "name": "王丽朵",
-      "role": "student",
-      "title": "专业硕士",
-      "research_direction": "知识记忆小组",
-      "email": "2025104472@ruc.edu.cn",
-      "groups": [
-        "知识记忆小组"
-      ],
-      "is_ruc": true,
-      "slug": "wld",
-      "people_group": "在读硕士生",
-      "avatar": "avatar.jpg",
-      "school": "中国人民大学智慧治理学院",
-      "year": "2025",
-      "display_identity": "人大智慧治理学院 2025级专业硕士",
-      "display_order": 5
-    },
-    {
-      "id": 22,
-      "name": "田博",
-      "role": "student",
-      "title": "专业硕士",
-      "research_direction": "多模因果小组",
-      "email": "2025104470@ruc.edu.cn",
-      "groups": [
-        "多模因果小组"
-      ],
-      "is_ruc": true,
-      "slug": "tb",
-      "people_group": "在读硕士生",
-      "avatar": "avatar.png",
-      "school": "中国人民大学智慧治理学院",
-      "year": "2025",
-      "display_identity": "人大智慧治理学院 2025级专业硕士",
-      "display_order": 6
-    },
-    {
-      "id": 23,
-      "name": "葛珩璇",
-      "role": "student",
-      "title": "专业硕士",
-      "research_direction": "知识记忆小组",
-      "email": "2025104455@ruc.edu.cn",
-      "groups": [
-        "知识记忆小组"
-      ],
-      "is_ruc": true,
-      "slug": "ghx",
-      "people_group": "在读硕士生",
-      "avatar": "avatar.png",
-      "school": "中国人民大学智慧治理学院",
-      "year": "2025",
-      "display_identity": "人大智慧治理学院 2025级专业硕士",
-      "display_order": 7
+      "year": "2027",
+      "display_identity": "人大智慧治理学院 2027级联培专业硕士",
+      "display_order": 36
     },
     {
       "id": 37,
@@ -753,7 +753,7 @@
       "is_ruc": true,
       "slug": "_zjp_",
       "people_group": "本科先锋队",
-      "avatar": "avatar.jpg",
+      "avatar": "avatar.png",
       "school": "中国人民大学智慧治理学院",
       "year": "2025",
       "display_identity": "人大智慧治理学院 2025级本科生",
@@ -787,7 +787,7 @@
       "is_ruc": true,
       "slug": "_hqz_",
       "people_group": "本科先锋队",
-      "avatar": "avatar.jpg",
+      "avatar": "avatar.png",
       "school": "中国人民大学中法学院",
       "year": "2025",
       "display_identity": "人大中法学院 2025级本科生",
@@ -850,12 +850,12 @@
       "groups": [],
       "is_ruc": true,
       "slug": "yuzhiyu",
-      "people_group": "在读硕士生",
+      "people_group": "外部实习生",
       "avatar": "avatar.jpeg",
       "school": "中国人民大学智慧治理学院",
       "year": "2026",
       "display_identity": "人大智慧治理学院 2026级专业硕士",
-      "display_order": 23
+      "display_order": 44
     },
     {
       "id": 44,
@@ -867,12 +867,12 @@
       "groups": [],
       "is_ruc": true,
       "slug": "wuyihua",
-      "people_group": "在读硕士生",
+      "people_group": "外部实习生",
       "avatar": "avatar.jpg",
       "school": "中国人民大学智慧治理学院",
       "year": "2026",
       "display_identity": "人大智慧治理学院 2026级专业硕士",
-      "display_order": 24
+      "display_order": 45
     },
     {
       "id": 41,

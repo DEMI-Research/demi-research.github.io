@@ -3,7 +3,7 @@ title: 李泽恺
 first_name: 泽恺
 last_name: 李
 superuser: false
-role: 学术硕士
+role: 2026级学术硕士<br><br>中国人民大学智慧治理学院
 grade: 26
 organizations:
 - name: 中国人民大学智慧治理学院
@@ -16,4 +16,5 @@ email: ''
 highlight_name: false
 user_groups:
 - 在读硕士生
+display_order: 35
 ---

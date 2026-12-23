@@ -3,7 +3,7 @@ title: 付亚丽
 first_name: 亚丽
 last_name: 付
 superuser: false
-role: 学术博士
+role: 2026级学术博士<br><br>中国人民大学信息学院
 grade: 26
 organizations:
 - name: 中国人民大学信息学院
@@ -18,6 +18,7 @@ email: ''
 highlight_name: false
 user_groups:
 - 在读博士生
+display_order: 12
 ---
 
 ...
