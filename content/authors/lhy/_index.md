@@ -7,7 +7,7 @@ role: 2025级学术博士<br><br>中国人民大学信息学院
 grade: 25
 organizations:
 - name: 中国人民大学信息学院
-bio: 研究方向：多模智能小组。
+bio: 研究方向：知识记忆小组。
 interests:
 - 大语言模型（LLMs）
 - 人工智能
