@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:50:00+08:00",
+  "generated_at": "2026-12-31T09:30:00+08:00",
   "lab": {
     "name_zh": "中国人民大学数据工程与多模态智能实验室",
     "name_en": "Data Engineering & Multimodal Intelligence Laboratory",
@@ -924,6 +924,25 @@
       "year": "",
       "display_identity": "西交利物浦大学 实习生",
       "display_order": 48
+    },
+    {
+      "id": 49,
+      "name": "刘慧娴",
+      "role": "student",
+      "title": "本科实习生",
+      "research_direction": "多模智能小组",
+      "email": "pureredknight@gmail.com",
+      "groups": [
+        "多模智能小组"
+      ],
+      "is_ruc": false,
+      "slug": "liuhuixian",
+      "people_group": "外部实习生",
+      "avatar": "avatar.png",
+      "school": "哈尔滨工业大学",
+      "year": "2024",
+      "display_identity": "哈尔滨工业大学 2024级本科实习生",
+      "display_order": 49
     }
   ],
   "source": {
