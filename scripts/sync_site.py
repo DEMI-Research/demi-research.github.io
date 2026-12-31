@@ -119,7 +119,7 @@ def make_square_avatar(source: Path, target: Path) -> None:
                 faces = detector.detect(bgr)[1]
                 if faces is not None and len(faces):
                     x, y, width, height = max(faces, key=lambda box: box[2] * box[3])[:4]
-                    side = int(max(width * 2.05, height * 2.35))
+                    side = min(int(max(width * 2.05, height * 2.35)), image.width, image.height)
                     center_x = x + width / 2
                     center_y = y + height * 0.43
                     left = int(center_x - side / 2)
